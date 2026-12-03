@@ -1,0 +1,401 @@
+match_id,date,batting_team,bowling_team,venue,runs_10,wkts_10,fours_10,sixes_10,dots_10,extras_10,runs_last3,crr_10,won_toss,period,final_total
+980903,2016-04-10,Delhi Daredevils,Kolkata Knight Riders,Eden Gardens,55,5,4,2,36,2,13,5.5,0,early,98
+980905,2016-04-11,Kings XI Punjab,Gujarat Lions,"Punjab Cricket Association IS Bindra Stadium, Mohali",87,1,10,3,24,3,30,8.7,0,early,161
+980907,2016-04-12,Royal Challengers Bangalore,Sunrisers Hyderabad,M Chinnaswamy Stadium,88,1,7,5,24,2,36,8.8,0,early,227
+980909,2016-04-13,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,81,1,6,2,16,6,29,8.1,0,early,187
+980911,2016-04-14,Rising Pune Supergiants,Gujarat Lions,Saurashtra Cricket Association Stadium,87,1,7,4,18,1,21,8.7,1,early,163
+980913,2016-04-15,Kings XI Punjab,Delhi Daredevils,Feroz Shah Kotla,58,4,8,0,35,2,13,5.8,0,early,111
+980915,2016-04-16,Sunrisers Hyderabad,Kolkata Knight Riders,"Rajiv Gandhi International Stadium, Uppal",52,4,4,0,30,5,11,5.2,1,early,142
+980921,2016-04-17,Royal Challengers Bangalore,Delhi Daredevils,M Chinnaswamy Stadium,97,1,13,1,13,6,25,9.7,0,early,191
+980919,2016-04-17,Rising Pune Supergiants,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali",76,2,11,0,24,8,23,7.6,1,early,152
+980923,2016-04-18,Mumbai Indians,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",58,3,5,1,29,3,15,5.8,0,early,142
+980925,2016-04-19,Kings XI Punjab,Kolkata Knight Riders,"Punjab Cricket Association IS Bindra Stadium, Mohali",56,2,5,0,28,2,12,5.6,0,early,138
+980929,2016-04-21,Gujarat Lions,Sunrisers Hyderabad,Saurashtra Cricket Association Stadium,74,3,8,1,20,2,19,7.4,0,early,135
+980931,2016-04-22,Royal Challengers Bangalore,Rising Pune Supergiants,Maharashtra Cricket Association Stadium,79,1,7,2,17,3,26,7.9,0,early,185
+980935,2016-04-23,Kings XI Punjab,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",65,4,7,2,29,1,26,6.5,0,early,143
+980939,2016-04-24,Rising Pune Supergiants,Kolkata Knight Riders,Maharashtra Cricket Association Stadium,61,1,5,1,21,0,18,6.1,0,early,160
+980941,2016-04-25,Mumbai Indians,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali",77,1,9,1,19,2,28,7.7,0,early,189
+980945,2016-04-27,Gujarat Lions,Delhi Daredevils,Feroz Shah Kotla,110,0,11,6,16,1,28,11.0,0,early,172
+980947,2016-04-28,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,87,2,7,2,13,1,20,8.7,0,early,174
+980949,2016-04-29,Rising Pune Supergiants,Gujarat Lions,Maharashtra Cricket Association Stadium,85,1,9,1,16,4,30,8.5,0,early,195
+980953,2016-04-30,Sunrisers Hyderabad,Royal Challengers Bangalore,"Rajiv Gandhi International Stadium, Uppal",82,1,10,1,24,4,25,8.2,0,early,194
+980957,2016-05-01,Rising Pune Supergiants,Mumbai Indians,Maharashtra Cricket Association Stadium,93,2,7,5,23,4,19,9.3,0,early,159
+980955,2016-05-01,Kings XI Punjab,Gujarat Lions,Saurashtra Cricket Association Stadium,78,4,8,1,22,3,11,7.8,0,early,154
+980961,2016-05-03,Gujarat Lions,Delhi Daredevils,Saurashtra Cricket Association Stadium,65,3,6,1,24,4,26,6.5,0,early,149
+980965,2016-05-05,Delhi Daredevils,Rising Pune Supergiants,Feroz Shah Kotla,69,3,8,0,22,3,15,6.9,0,early,162
+980969,2016-05-07,Rising Pune Supergiants,Royal Challengers Bangalore,M Chinnaswamy Stadium,89,1,13,2,26,2,22,8.9,0,early,191
+980973,2016-05-08,Sunrisers Hyderabad,Mumbai Indians,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,85,1,11,1,21,3,24,8.5,0,early,177
+980977,2016-05-09,Royal Challengers Bangalore,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali",73,3,8,1,22,1,12,7.3,0,early,175
+980985,2016-05-13,Mumbai Indians,Kings XI Punjab,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,45,3,1,3,36,4,19,4.5,1,early,124
+980987,2016-05-14,Royal Challengers Bangalore,Gujarat Lions,M Chinnaswamy Stadium,76,1,9,2,25,2,26,7.6,0,early,248
+980991,2016-05-15,Kings XI Punjab,Sunrisers Hyderabad,"Punjab Cricket Association IS Bindra Stadium, Mohali",77,1,9,1,19,1,26,7.7,1,early,179
+980993,2016-05-15,Mumbai Indians,Delhi Daredevils,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,84,1,5,5,21,0,33,8.4,0,early,206
+980995,2016-05-16,Kolkata Knight Riders,Royal Challengers Bangalore,Eden Gardens,87,1,11,1,18,2,20,8.7,0,early,183
+981003,2016-05-20,Sunrisers Hyderabad,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,68,3,9,0,25,2,18,6.8,0,early,158
+981005,2016-05-21,Kings XI Punjab,Rising Pune Supergiants,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,76,2,8,2,24,4,20,7.6,1,early,172
+981009,2016-05-22,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,85,3,8,2,15,2,31,8.5,0,early,171
+981013,2016-05-24,Gujarat Lions,Royal Challengers Bangalore,M Chinnaswamy Stadium,58,3,5,2,28,3,25,5.8,0,early,158
+981015,2016-05-25,Sunrisers Hyderabad,Kolkata Knight Riders,Feroz Shah Kotla,71,3,6,2,20,2,24,7.1,0,early,162
+981017,2016-05-27,Gujarat Lions,Sunrisers Hyderabad,Feroz Shah Kotla,67,3,10,1,32,3,21,6.7,0,early,162
+981019,2016-05-29,Sunrisers Hyderabad,Royal Challengers Bangalore,M Chinnaswamy Stadium,97,2,10,4,18,4,32,9.7,1,early,208
+1082592,2017-04-06,Mumbai Indians,Rising Pune Supergiant,Maharashtra Cricket Association Stadium,82,3,7,4,26,1,19,8.2,0,early,184
+1082596,2017-04-09,Gujarat Lions,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",60,4,6,0,23,2,14,6.0,0,early,135
+1082600,2017-04-12,Sunrisers Hyderabad,Mumbai Indians,Wankhede Stadium,75,0,10,2,28,4,26,7.5,0,early,158
+1082601,2017-04-13,Kings XI Punjab,Kolkata Knight Riders,Eden Gardens,95,2,12,2,25,11,33,9.5,0,early,170
+1082603,2017-04-14,Rising Pune Supergiant,Gujarat Lions,Saurashtra Cricket Association Stadium,92,3,9,4,20,2,19,9.2,0,early,171
+1082602,2017-04-14,Royal Challengers Bangalore,Mumbai Indians,M Chinnaswamy Stadium,66,1,5,2,24,4,16,6.6,0,early,142
+1082605,2017-04-15,Delhi Daredevils,Kings XI Punjab,Feroz Shah Kotla,83,2,12,1,25,5,28,8.3,1,early,188
+1082604,2017-04-15,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,75,2,4,3,23,8,28,7.5,0,early,172
+1082607,2017-04-16,Rising Pune Supergiant,Royal Challengers Bangalore,M Chinnaswamy Stadium,79,2,10,1,22,6,18,7.9,0,early,161
+1082606,2017-04-16,Gujarat Lions,Mumbai Indians,Wankhede Stadium,75,1,7,2,23,2,26,7.5,0,early,176
+1082608,2017-04-17,Delhi Daredevils,Kolkata Knight Riders,Feroz Shah Kotla,83,2,12,0,15,0,24,8.3,1,early,168
+1082609,2017-04-17,Sunrisers Hyderabad,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",54,3,2,1,26,7,14,5.4,0,early,159
+1082610,2017-04-18,Royal Challengers Bangalore,Gujarat Lions,Saurashtra Cricket Association Stadium,92,0,9,5,21,1,38,9.2,0,early,213
+1082611,2017-04-19,Sunrisers Hyderabad,Delhi Daredevils,"Rajiv Gandhi International Stadium, Uppal",80,1,6,2,16,2,25,8.0,1,early,191
+1082612,2017-04-20,Kings XI Punjab,Mumbai Indians,Holkar Cricket Stadium,69,1,6,1,20,2,17,6.9,0,early,198
+1082613,2017-04-21,Kolkata Knight Riders,Gujarat Lions,Eden Gardens,96,1,13,2,14,2,25,9.6,0,early,187
+1082614,2017-04-22,Mumbai Indians,Delhi Daredevils,Wankhede Stadium,68,4,5,2,30,13,12,6.8,0,early,142
+1082615,2017-04-22,Sunrisers Hyderabad,Rising Pune Supergiant,Maharashtra Cricket Association Stadium,65,1,7,0,22,4,12,6.5,0,early,176
+1082617,2017-04-23,Kolkata Knight Riders,Royal Challengers Bangalore,Eden Gardens,87,4,9,2,21,7,19,8.7,0,early,131
+1082618,2017-04-24,Rising Pune Supergiant,Mumbai Indians,Wankhede Stadium,84,1,8,3,21,2,29,8.4,0,early,160
+1082620,2017-04-26,Rising Pune Supergiant,Kolkata Knight Riders,Maharashtra Cricket Association Stadium,83,1,10,1,17,3,21,8.3,0,early,182
+1082623,2017-04-28,Sunrisers Hyderabad,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali",107,1,11,5,16,1,35,10.7,0,early,207
+1082626,2017-04-30,Delhi Daredevils,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali",37,6,2,1,38,2,8,3.7,0,early,67
+1082629,2017-05-01,Gujarat Lions,Rising Pune Supergiant,Maharashtra Cricket Association Stadium,94,4,8,5,21,3,28,9.4,0,early,161
+1082628,2017-05-01,Royal Challengers Bangalore,Mumbai Indians,Wankhede Stadium,80,2,6,4,24,3,24,8.0,1,early,162
+1082630,2017-05-02,Sunrisers Hyderabad,Delhi Daredevils,Feroz Shah Kotla,83,2,8,3,26,5,16,8.3,0,early,185
+1082631,2017-05-03,Kolkata Knight Riders,Rising Pune Supergiant,Eden Gardens,59,4,5,2,31,5,15,5.9,0,early,155
+1082632,2017-05-04,Gujarat Lions,Delhi Daredevils,Feroz Shah Kotla,93,2,9,3,17,0,29,9.3,0,early,208
+1082633,2017-05-05,Kings XI Punjab,Royal Challengers Bangalore,M Chinnaswamy Stadium,55,3,5,1,30,0,16,5.5,0,early,138
+1082635,2017-05-06,Mumbai Indians,Delhi Daredevils,Feroz Shah Kotla,84,1,8,2,17,10,19,8.4,0,early,212
+1082637,2017-05-07,Kings XI Punjab,Gujarat Lions,"Punjab Cricket Association IS Bindra Stadium, Mohali",81,1,8,1,16,3,27,8.1,0,early,189
+1082639,2017-05-09,Kings XI Punjab,Kolkata Knight Riders,"Punjab Cricket Association IS Bindra Stadium, Mohali",63,3,7,0,27,5,18,6.3,0,early,167
+1082640,2017-05-10,Gujarat Lions,Delhi Daredevils,Green Park,91,3,10,3,19,5,29,9.1,0,early,195
+1082641,2017-05-11,Kings XI Punjab,Mumbai Indians,Wankhede Stadium,126,1,14,6,15,4,41,12.6,0,early,230
+1082642,2017-05-12,Delhi Daredevils,Rising Pune Supergiant,Feroz Shah Kotla,85,3,11,2,23,2,22,8.5,1,early,168
+1082643,2017-05-13,Gujarat Lions,Sunrisers Hyderabad,Green Park,105,0,10,6,19,3,32,10.5,0,early,154
+1082644,2017-05-13,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,79,2,9,1,25,15,22,7.9,0,early,173
+1082646,2017-05-14,Royal Challengers Bangalore,Delhi Daredevils,Feroz Shah Kotla,66,1,5,3,27,1,25,6.6,1,early,161
+1082647,2017-05-16,Rising Pune Supergiant,Mumbai Indians,Wankhede Stadium,63,2,4,2,23,2,21,6.3,0,early,162
+1082649,2017-05-19,Kolkata Knight Riders,Mumbai Indians,M Chinnaswamy Stadium,43,5,2,1,32,3,12,4.3,0,early,107
+1082650,2017-05-21,Mumbai Indians,Rising Pune Supergiant,"Rajiv Gandhi International Stadium, Uppal",56,3,6,0,28,3,15,5.6,1,early,129
+1136561,2018-04-07,Mumbai Indians,Chennai Super Kings,Wankhede Stadium,65,2,6,2,31,2,22,6.5,0,early,165
+1136562,2018-04-08,Delhi Daredevils,Kings XI Punjab,Punjab Cricket Association IS Bindra Stadium,77,2,5,2,16,4,23,7.7,0,early,166
+1136564,2018-04-09,Rajasthan Royals,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,71,3,8,0,23,4,15,7.1,0,early,125
+1136565,2018-04-10,Kolkata Knight Riders,Chennai Super Kings,MA Chidambaram Stadium,89,5,9,5,27,2,16,8.9,0,early,202
+1136568,2018-04-13,Kings XI Punjab,Royal Challengers Bangalore,M.Chinnaswamy Stadium,84,3,8,4,23,2,23,8.4,0,early,155
+1136569,2018-04-14,Mumbai Indians,Delhi Daredevils,Wankhede Stadium,107,1,11,5,20,7,20,10.7,0,early,194
+1136570,2018-04-14,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,70,2,9,2,29,0,18,7.0,0,early,138
+1136571,2018-04-15,Rajasthan Royals,Royal Challengers Bangalore,M.Chinnaswamy Stadium,76,2,8,2,22,5,22,7.6,0,early,217
+1136573,2018-04-16,Kolkata Knight Riders,Delhi Daredevils,Eden Gardens,85,2,7,6,28,0,25,8.5,0,early,200
+1136577,2018-04-20,Chennai Super Kings,Rajasthan Royals,Maharashtra Cricket Association Stadium,107,1,12,5,17,1,33,10.7,0,early,204
+1136579,2018-04-21,Delhi Daredevils,Royal Challengers Bangalore,M.Chinnaswamy Stadium,58,2,5,1,24,3,26,5.8,0,early,174
+1136581,2018-04-22,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,93,1,6,6,20,2,41,9.3,1,early,167
+1136580,2018-04-22,Chennai Super Kings,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,54,2,4,2,32,3,22,5.4,0,early,182
+1136583,2018-04-24,Sunrisers Hyderabad,Mumbai Indians,Wankhede Stadium,82,5,12,0,25,11,26,8.2,0,early,118
+1136586,2018-04-27,Delhi Daredevils,Kolkata Knight Riders,Arun Jaitley Stadium,84,1,9,3,21,0,25,8.4,0,early,219
+1136587,2018-04-28,Chennai Super Kings,Mumbai Indians,Maharashtra Cricket Association Stadium,91,1,6,6,22,3,31,9.1,0,early,169
+1136588,2018-04-29,Sunrisers Hyderabad,Rajasthan Royals,Sawai Mansingh Stadium,70,1,8,0,19,0,22,7.0,1,early,151
+1136589,2018-04-29,Royal Challengers Bangalore,Kolkata Knight Riders,M.Chinnaswamy Stadium,75,3,7,3,24,5,23,7.5,0,early,175
+1136590,2018-04-30,Chennai Super Kings,Delhi Daredevils,Maharashtra Cricket Association Stadium,96,0,5,8,20,2,25,9.6,0,early,211
+1136591,2018-05-01,Royal Challengers Bangalore,Mumbai Indians,M.Chinnaswamy Stadium,82,2,5,6,28,4,32,8.2,0,early,167
+1136593,2018-05-03,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,90,1,12,3,22,1,21,9.0,0,early,177
+1136594,2018-05-04,Kings XI Punjab,Mumbai Indians,Holkar Cricket Stadium,78,1,6,4,27,8,24,7.8,0,early,174
+1136595,2018-05-05,Royal Challengers Bangalore,Chennai Super Kings,Maharashtra Cricket Association Stadium,68,3,7,2,26,3,17,6.8,0,early,127
+1136596,2018-05-05,Delhi Daredevils,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,95,1,8,4,14,1,29,9.5,1,early,163
+1136598,2018-05-06,Rajasthan Royals,Kings XI Punjab,Holkar Cricket Stadium,81,2,8,1,14,6,24,8.1,0,early,152
+1136597,2018-05-06,Mumbai Indians,Kolkata Knight Riders,Wankhede Stadium,95,1,11,4,23,2,29,9.5,0,early,181
+1136599,2018-05-07,Sunrisers Hyderabad,Royal Challengers Bangalore,Rajiv Gandhi International Stadium,61,3,6,0,22,3,19,6.1,0,early,146
+1136601,2018-05-09,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,72,2,8,2,25,2,21,7.2,0,early,210
+1136602,2018-05-10,Delhi Daredevils,Sunrisers Hyderabad,Arun Jaitley Stadium,52,3,6,0,28,1,9,5.2,1,early,187
+1136603,2018-05-11,Chennai Super Kings,Rajasthan Royals,Sawai Mansingh Stadium,90,1,8,3,17,6,31,9.0,1,early,176
+1136605,2018-05-12,Delhi Daredevils,Royal Challengers Bangalore,Arun Jaitley Stadium,78,2,7,3,23,4,30,7.8,0,early,181
+1136604,2018-05-12,Kolkata Knight Riders,Kings XI Punjab,Holkar Cricket Stadium,106,1,11,5,17,2,35,10.6,0,early,245
+1136607,2018-05-13,Mumbai Indians,Rajasthan Royals,Wankhede Stadium,86,0,11,2,23,3,31,8.6,0,early,168
+1136606,2018-05-13,Sunrisers Hyderabad,Chennai Super Kings,Maharashtra Cricket Association Stadium,62,1,8,0,27,7,23,6.2,0,early,179
+1136610,2018-05-16,Mumbai Indians,Kings XI Punjab,Wankhede Stadium,79,4,5,5,23,3,13,7.9,0,early,186
+1136611,2018-05-17,Royal Challengers Bangalore,Sunrisers Hyderabad,M.Chinnaswamy Stadium,84,2,10,3,22,0,33,8.4,0,early,218
+1136612,2018-05-18,Delhi Daredevils,Chennai Super Kings,Arun Jaitley Stadium,77,1,7,3,27,6,30,7.7,0,early,162
+1136614,2018-05-19,Sunrisers Hyderabad,Kolkata Knight Riders,Rajiv Gandhi International Stadium,92,1,10,2,19,8,22,9.2,1,early,172
+1136616,2018-05-20,Kings XI Punjab,Chennai Super Kings,Maharashtra Cricket Association Stadium,71,3,6,2,26,7,32,7.1,0,early,153
+1136617,2018-05-22,Sunrisers Hyderabad,Chennai Super Kings,Wankhede Stadium,64,4,8,0,27,1,13,6.4,0,early,139
+1136618,2018-05-23,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,63,4,7,0,28,7,15,6.3,0,early,169
+1136619,2018-05-25,Sunrisers Hyderabad,Kolkata Knight Riders,Eden Gardens,79,2,9,1,18,2,23,7.9,0,early,174
+1136620,2018-05-27,Sunrisers Hyderabad,Chennai Super Kings,Wankhede Stadium,73,2,5,3,23,4,22,7.3,0,early,178
+1175358,2019-03-24,Delhi Capitals,Mumbai Indians,Wankhede Stadium,82,2,8,3,22,2,33,8.2,0,early,213
+1175362,2019-03-28,Mumbai Indians,Royal Challengers Bangalore,M.Chinnaswamy Stadium,82,1,10,2,23,4,26,8.2,0,early,187
+1175363,2019-03-29,Rajasthan Royals,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,75,1,4,3,21,2,30,7.5,1,early,198
+1175365,2019-03-30,Kolkata Knight Riders,Delhi Capitals,Arun Jaitley Stadium,64,5,8,1,29,1,20,6.4,0,early,185
+1175368,2019-04-01,Kings XI Punjab,Delhi Capitals,Punjab Cricket Association IS Bindra Stadium,86,3,10,3,27,6,28,8.6,0,early,166
+1175369,2019-04-02,Royal Challengers Bangalore,Rajasthan Royals,Sawai Mansingh Stadium,73,2,11,0,25,3,18,7.3,0,early,158
+1175371,2019-04-04,Delhi Capitals,Sunrisers Hyderabad,Arun Jaitley Stadium,56,3,4,1,23,2,15,5.6,0,early,129
+1175372,2019-04-05,Royal Challengers Bangalore,Kolkata Knight Riders,M.Chinnaswamy Stadium,78,1,9,0,17,1,18,7.8,0,early,205
+1178393,2019-04-06,Chennai Super Kings,Kings XI Punjab,MA Chidambaram Stadium,71,1,6,3,24,2,16,7.1,1,early,160
+1178394,2019-04-06,Mumbai Indians,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,52,3,3,2,30,0,14,5.2,0,early,136
+1178395,2019-04-07,Royal Challengers Bangalore,Delhi Capitals,M.Chinnaswamy Stadium,63,2,3,2,21,3,21,6.3,0,early,149
+1178396,2019-04-07,Rajasthan Royals,Kolkata Knight Riders,Sawai Mansingh Stadium,56,1,7,0,29,2,21,5.6,0,middle,139
+1178397,2019-04-08,Sunrisers Hyderabad,Kings XI Punjab,Punjab Cricket Association IS Bindra Stadium,50,1,2,0,29,8,19,5.0,0,middle,150
+1178399,2019-04-10,Kings XI Punjab,Mumbai Indians,Wankhede Stadium,93,0,7,7,26,3,30,9.3,0,middle,197
+1178401,2019-04-12,Kolkata Knight Riders,Delhi Capitals,Eden Gardens,72,2,9,1,25,2,14,7.2,0,middle,178
+1178403,2019-04-13,Kings XI Punjab,Royal Challengers Bangalore,Punjab Cricket Association IS Bindra Stadium,90,2,9,5,26,3,21,9.0,0,middle,173
+1178405,2019-04-14,Delhi Capitals,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,87,3,10,3,24,2,28,8.7,0,middle,155
+1178404,2019-04-14,Kolkata Knight Riders,Chennai Super Kings,Eden Gardens,77,1,10,2,27,5,19,7.7,0,middle,161
+1178407,2019-04-16,Kings XI Punjab,Rajasthan Royals,Punjab Cricket Association IS Bindra Stadium,75,2,3,5,25,4,25,7.5,0,middle,182
+1178408,2019-04-17,Chennai Super Kings,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,80,1,7,3,20,3,25,8.0,1,middle,132
+1178409,2019-04-18,Mumbai Indians,Delhi Capitals,Arun Jaitley Stadium,75,3,5,3,18,2,16,7.5,1,middle,168
+1178410,2019-04-19,Royal Challengers Bangalore,Kolkata Knight Riders,Eden Gardens,70,2,6,2,23,2,23,7.0,0,middle,213
+1178412,2019-04-20,Kings XI Punjab,Delhi Capitals,Arun Jaitley Stadium,92,3,8,6,23,0,31,9.2,0,middle,163
+1178411,2019-04-20,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,81,1,7,2,21,7,28,8.1,0,middle,161
+1178414,2019-04-21,Royal Challengers Bangalore,Chennai Super Kings,M.Chinnaswamy Stadium,74,2,6,4,27,1,16,7.4,0,middle,161
+1178417,2019-04-24,Royal Challengers Bangalore,Kings XI Punjab,M.Chinnaswamy Stadium,84,4,11,2,25,5,9,8.4,0,middle,202
+1178418,2019-04-25,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,49,3,6,0,34,6,14,4.9,0,middle,175
+1178419,2019-04-26,Mumbai Indians,Chennai Super Kings,MA Chidambaram Stadium,84,1,6,4,21,3,33,8.4,0,middle,155
+1178421,2019-04-28,Delhi Capitals,Royal Challengers Bangalore,Arun Jaitley Stadium,88,1,10,3,21,1,19,8.8,1,middle,187
+1178423,2019-04-29,Sunrisers Hyderabad,Kings XI Punjab,Rajiv Gandhi International Stadium,103,1,8,3,14,15,21,10.3,0,middle,212
+1178425,2019-05-01,Chennai Super Kings,Delhi Capitals,MA Chidambaram Stadium,53,1,7,0,30,1,17,5.3,0,middle,179
+1178427,2019-05-03,Kings XI Punjab,Kolkata Knight Riders,Punjab Cricket Association IS Bindra Stadium,84,2,7,4,24,1,30,8.4,0,middle,183
+1178429,2019-05-04,Sunrisers Hyderabad,Royal Challengers Bangalore,M.Chinnaswamy Stadium,71,3,8,2,28,1,12,7.1,0,middle,175
+1178428,2019-05-04,Rajasthan Royals,Delhi Capitals,Arun Jaitley Stadium,55,4,5,1,28,1,20,5.5,1,middle,115
+1178431,2019-05-05,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,61,2,2,4,30,3,10,6.1,0,middle,133
+1181767,2019-05-10,Delhi Capitals,Chennai Super Kings,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,68,3,9,0,22,2,24,6.8,0,middle,147
+1181768,2019-05-12,Mumbai Indians,Chennai Super Kings,Rajiv Gandhi International Stadium,70,2,3,5,28,3,20,7.0,1,middle,149
+1216492,2020-09-19,Mumbai Indians,Chennai Super Kings,Sheikh Zayed Stadium,86,2,10,1,17,3,26,8.6,0,middle,162
+1216493,2020-09-20,Delhi Capitals,Kings XI Punjab,Dubai International Cricket Stadium,49,3,4,1,33,4,22,4.9,0,middle,157
+1216534,2020-09-21,Royal Challengers Bangalore,Sunrisers Hyderabad,Dubai International Cricket Stadium,86,0,9,2,21,5,27,8.6,0,middle,163
+1216539,2020-09-25,Delhi Capitals,Chennai Super Kings,Dubai International Cricket Stadium,88,0,10,2,19,2,39,8.8,0,middle,175
+1216545,2020-09-26,Sunrisers Hyderabad,Kolkata Knight Riders,Sheikh Zayed Stadium,61,2,2,3,24,0,16,6.1,1,middle,142
+1216527,2020-09-27,Kings XI Punjab,Rajasthan Royals,Sharjah Cricket Stadium,110,0,9,6,15,5,43,11.0,0,middle,223
+1216547,2020-09-28,Royal Challengers Bangalore,Mumbai Indians,Dubai International Cricket Stadium,85,1,10,1,23,7,20,8.5,0,middle,201
+1216532,2020-09-29,Sunrisers Hyderabad,Delhi Capitals,Sheikh Zayed Stadium,82,1,4,3,17,4,30,8.2,0,middle,162
+1216504,2020-09-30,Kolkata Knight Riders,Rajasthan Royals,Dubai International Cricket Stadium,82,2,8,3,26,4,30,8.2,0,middle,174
+1216514,2020-10-03,Rajasthan Royals,Royal Challengers Bangalore,Sheikh Zayed Stadium,70,3,7,2,24,0,24,7.0,1,middle,154
+1216513,2020-10-04,Kings XI Punjab,Chennai Super Kings,Dubai International Cricket Stadium,71,1,7,0,19,3,16,7.1,1,middle,178
+1216538,2020-10-04,Mumbai Indians,Sunrisers Hyderabad,Sharjah Cricket Stadium,90,2,10,3,20,2,31,9.0,1,middle,208
+1216519,2020-10-05,Delhi Capitals,Royal Challengers Bangalore,Dubai International Cricket Stadium,85,2,9,2,19,1,13,8.5,0,middle,196
+1216511,2020-10-06,Mumbai Indians,Rajasthan Royals,Sheikh Zayed Stadium,90,3,10,4,25,7,25,9.0,1,middle,193
+1216501,2020-10-07,Kolkata Knight Riders,Chennai Super Kings,Sheikh Zayed Stadium,93,2,9,3,17,5,29,9.3,1,middle,167
+1216500,2020-10-09,Delhi Capitals,Rajasthan Royals,Sharjah Cricket Stadium,87,4,7,5,26,4,21,8.7,0,middle,184
+1216529,2020-10-11,Delhi Capitals,Mumbai Indians,Sheikh Zayed Stadium,80,2,10,1,23,3,29,8.0,1,middle,162
+1216540,2020-10-12,Royal Challengers Bangalore,Kolkata Knight Riders,Sharjah Cricket Stadium,78,1,7,2,18,4,20,7.8,1,middle,194
+1216528,2020-10-13,Chennai Super Kings,Sunrisers Hyderabad,Dubai International Cricket Stadium,69,2,6,3,28,2,17,6.9,1,middle,167
+1216543,2020-10-14,Delhi Capitals,Rajasthan Royals,Dubai International Cricket Stadium,79,2,7,1,20,6,27,7.9,1,middle,161
+1216531,2020-10-15,Royal Challengers Bangalore,Kings XI Punjab,Sharjah Cricket Stadium,83,2,7,2,16,7,20,8.3,1,middle,171
+1216522,2020-10-17,Rajasthan Royals,Royal Challengers Bangalore,Dubai International Cricket Stadium,80,3,10,2,27,4,18,8.0,1,middle,177
+1216509,2020-10-17,Chennai Super Kings,Delhi Capitals,Sharjah Cricket Stadium,71,1,10,1,27,1,28,7.1,1,middle,179
+1216533,2020-10-19,Chennai Super Kings,Rajasthan Royals,Sheikh Zayed Stadium,56,4,6,1,31,1,11,5.6,1,middle,125
+1216546,2020-10-20,Delhi Capitals,Kings XI Punjab,Dubai International Cricket Stadium,83,2,10,2,21,2,25,8.3,1,middle,164
+1216518,2020-10-22,Rajasthan Royals,Sunrisers Hyderabad,Dubai International Cricket Stadium,74,1,7,1,20,1,21,7.4,0,middle,154
+1216498,2020-10-24,Kings XI Punjab,Sunrisers Hyderabad,Dubai International Cricket Stadium,66,2,5,2,26,2,10,6.6,0,middle,126
+1216497,2020-10-24,Kolkata Knight Riders,Delhi Capitals,Sheikh Zayed Stadium,75,3,8,2,25,2,34,7.5,0,middle,194
+1216544,2020-10-25,Royal Challengers Bangalore,Chennai Super Kings,Dubai International Cricket Stadium,72,2,7,1,19,5,21,7.2,1,middle,145
+1216541,2020-10-25,Mumbai Indians,Rajasthan Royals,Sheikh Zayed Stadium,89,1,8,3,21,8,27,8.9,1,middle,195
+1216520,2020-10-26,Kolkata Knight Riders,Kings XI Punjab,Sharjah Cricket Stadium,92,4,7,7,26,1,26,9.2,0,middle,149
+1216524,2020-10-27,Sunrisers Hyderabad,Delhi Capitals,Dubai International Cricket Stadium,113,1,15,2,13,1,29,11.3,0,middle,219
+1216499,2020-10-28,Royal Challengers Bangalore,Mumbai Indians,Sheikh Zayed Stadium,88,1,13,1,21,0,28,8.8,0,middle,164
+1216536,2020-10-29,Kolkata Knight Riders,Chennai Super Kings,Dubai International Cricket Stadium,70,2,9,2,27,0,18,7.0,0,middle,172
+1216537,2020-10-30,Kings XI Punjab,Rajasthan Royals,Sheikh Zayed Stadium,81,1,6,5,30,5,18,8.1,0,middle,185
+1216502,2020-10-31,Royal Challengers Bangalore,Sunrisers Hyderabad,Sharjah Cricket Stadium,61,2,6,0,23,3,23,6.1,0,middle,120
+1216506,2020-11-01,Kings XI Punjab,Chennai Super Kings,Sheikh Zayed Stadium,65,2,8,1,24,0,9,6.5,0,middle,153
+1216495,2020-11-03,Mumbai Indians,Sunrisers Hyderabad,Sharjah Cricket Stadium,78,2,7,3,21,1,26,7.8,0,middle,149
+1237178,2020-11-06,Royal Challengers Bangalore,Sunrisers Hyderabad,Sheikh Zayed Stadium,54,2,3,1,23,1,17,5.4,0,middle,131
+1237180,2020-11-08,Delhi Capitals,Sunrisers Hyderabad,Sheikh Zayed Stadium,102,1,10,4,15,3,26,10.2,1,middle,189
+1237181,2020-11-10,Delhi Capitals,Mumbai Indians,Dubai International Cricket Stadium,75,3,7,2,22,0,29,7.5,1,middle,156
+1254060,2021-04-11,Kolkata Knight Riders,Sunrisers Hyderabad,"MA Chidambaram Stadium, Chepauk, Chennai",83,1,10,3,24,0,30,8.3,0,middle,187
+1254061,2021-04-12,Punjab Kings,Rajasthan Royals,"Wankhede Stadium, Mumbai",89,2,11,2,22,3,31,8.9,0,middle,221
+1254065,2021-04-16,Punjab Kings,Chennai Super Kings,"Wankhede Stadium, Mumbai",48,5,6,1,38,2,22,4.8,0,middle,106
+1254069,2021-04-19,Chennai Super Kings,Rajasthan Royals,"Wankhede Stadium, Mumbai",82,3,6,4,25,7,23,8.2,0,middle,188
+1254070,2021-04-20,Mumbai Indians,Delhi Capitals,"MA Chidambaram Stadium, Chepauk, Chennai",78,4,7,3,26,5,11,7.8,1,middle,137
+1254072,2021-04-21,Chennai Super Kings,Kolkata Knight Riders,"Wankhede Stadium, Mumbai",82,0,8,3,21,1,22,8.2,0,middle,220
+1254071,2021-04-21,Punjab Kings,Sunrisers Hyderabad,"MA Chidambaram Stadium, Chepauk, Chennai",53,4,5,0,26,0,14,5.3,1,middle,120
+1254073,2021-04-22,Rajasthan Royals,Royal Challengers Bangalore,"Wankhede Stadium, Mumbai",70,4,6,3,29,6,33,7.0,0,middle,177
+1254074,2021-04-23,Mumbai Indians,Punjab Kings,"MA Chidambaram Stadium, Chepauk, Chennai",49,2,3,1,26,0,23,4.9,0,middle,131
+1254075,2021-04-24,Kolkata Knight Riders,Rajasthan Royals,"Wankhede Stadium, Mumbai",55,3,4,1,29,2,18,5.5,0,middle,133
+1254076,2021-04-25,Chennai Super Kings,Royal Challengers Bangalore,"Wankhede Stadium, Mumbai",83,1,8,3,23,3,23,8.3,1,middle,191
+1254077,2021-04-25,Delhi Capitals,Sunrisers Hyderabad,"MA Chidambaram Stadium, Chepauk, Chennai",80,0,10,1,21,2,24,8.0,1,middle,159
+1254078,2021-04-26,Punjab Kings,Kolkata Knight Riders,"Narendra Modi Stadium, Ahmedabad",56,3,3,3,32,4,15,5.6,0,middle,123
+1254079,2021-04-27,Royal Challengers Bangalore,Delhi Capitals,"Narendra Modi Stadium, Ahmedabad",68,3,6,2,25,1,21,6.8,0,middle,171
+1254082,2021-04-29,Kolkata Knight Riders,Delhi Capitals,"Narendra Modi Stadium, Ahmedabad",73,2,6,2,18,2,24,7.3,0,middle,154
+1254081,2021-04-29,Rajasthan Royals,Mumbai Indians,"Arun Jaitley Stadium, Delhi",91,2,8,5,21,2,33,9.1,0,middle,171
+1254086,2021-05-02,Punjab Kings,Delhi Capitals,"Narendra Modi Stadium, Ahmedabad",63,2,3,2,21,1,16,6.3,0,middle,166
+1254085,2021-05-02,Rajasthan Royals,Sunrisers Hyderabad,"Arun Jaitley Stadium, Delhi",77,1,6,3,26,8,17,7.7,0,middle,220
+1254104,2021-09-19,Chennai Super Kings,Mumbai Indians,Dubai International Cricket Stadium,44,5,4,0,36,7,17,4.4,1,middle,156
+1254111,2021-09-21,Rajasthan Royals,Punjab Kings,Dubai International Cricket Stadium,94,2,13,3,23,5,26,9.4,0,middle,185
+1254105,2021-09-22,Sunrisers Hyderabad,Delhi Capitals,Dubai International Cricket Stadium,61,3,4,1,26,8,22,6.1,1,middle,134
+1254096,2021-09-23,Mumbai Indians,Kolkata Knight Riders,"Zayed Cricket Stadium, Abu Dhabi",80,1,7,3,22,3,20,8.0,0,middle,155
+1254113,2021-09-24,Royal Challengers Bangalore,Chennai Super Kings,Sharjah Cricket Stadium,90,0,9,3,16,3,29,9.0,0,middle,156
+1254107,2021-09-25,Punjab Kings,Sunrisers Hyderabad,Sharjah Cricket Stadium,55,2,5,0,27,2,23,5.5,0,middle,125
+1254108,2021-09-26,Royal Challengers Bangalore,Mumbai Indians,Dubai International Cricket Stadium,82,2,5,5,26,6,24,8.2,0,middle,165
+1254100,2021-09-27,Rajasthan Royals,Sunrisers Hyderabad,Dubai International Cricket Stadium,77,2,10,1,20,1,20,7.7,1,middle,164
+1254092,2021-09-28,Delhi Capitals,Kolkata Knight Riders,Sharjah Cricket Stadium,64,2,8,0,24,1,22,6.4,0,middle,127
+1254099,2021-09-28,Punjab Kings,Mumbai Indians,"Zayed Cricket Stadium, Abu Dhabi",62,4,7,0,24,3,16,6.2,0,middle,135
+1254103,2021-09-29,Rajasthan Royals,Royal Challengers Bangalore,Dubai International Cricket Stadium,91,1,8,5,23,1,24,9.1,0,middle,149
+1254091,2021-09-30,Sunrisers Hyderabad,Chennai Super Kings,Sharjah Cricket Stadium,63,2,3,2,26,7,18,6.3,0,middle,134
+1254102,2021-10-01,Kolkata Knight Riders,Punjab Kings,Dubai International Cricket Stadium,76,1,9,1,22,2,21,7.6,0,middle,165
+1254112,2021-10-02,Mumbai Indians,Delhi Capitals,Sharjah Cricket Stadium,66,2,4,3,25,1,26,6.6,0,middle,129
+1254109,2021-10-03,Sunrisers Hyderabad,Kolkata Knight Riders,Dubai International Cricket Stadium,51,3,6,0,32,1,12,5.1,1,middle,115
+1254090,2021-10-03,Royal Challengers Bangalore,Punjab Kings,Sharjah Cricket Stadium,69,2,6,3,30,5,12,6.9,1,middle,164
+1254110,2021-10-04,Chennai Super Kings,Delhi Capitals,Dubai International Cricket Stadium,69,4,5,0,23,13,13,6.9,0,middle,136
+1254093,2021-10-05,Rajasthan Royals,Mumbai Indians,Sharjah Cricket Stadium,50,5,6,1,35,2,7,5.0,0,middle,90
+1254106,2021-10-07,Kolkata Knight Riders,Rajasthan Royals,Sharjah Cricket Stadium,69,0,4,3,24,5,25,6.9,0,middle,171
+1254094,2021-10-07,Chennai Super Kings,Punjab Kings,Dubai International Cricket Stadium,53,4,5,0,28,4,20,5.3,0,middle,134
+1254088,2021-10-08,Mumbai Indians,Sunrisers Hyderabad,"Zayed Cricket Stadium, Abu Dhabi",131,3,16,5,12,7,35,13.1,1,middle,235
+1254115,2021-10-11,Royal Challengers Bangalore,Kolkata Knight Riders,Sharjah Cricket Stadium,70,2,6,0,16,7,13,7.0,1,middle,138
+1254116,2021-10-13,Delhi Capitals,Kolkata Knight Riders,Sharjah Cricket Stadium,65,1,4,3,26,3,16,6.5,0,middle,135
+1254117,2021-10-15,Chennai Super Kings,Kolkata Knight Riders,Dubai International Cricket Stadium,80,1,6,3,16,2,24,8.0,0,middle,192
+1304048,2022-03-27,Mumbai Indians,Delhi Capitals,"Brabourne Stadium, Mumbai",79,1,8,3,24,1,23,7.9,0,middle,177
+1304049,2022-03-27,Royal Challengers Bangalore,Punjab Kings,"Dr DY Patil Sports Academy, Mumbai",70,1,3,2,31,18,20,7.0,0,middle,205
+1304050,2022-03-28,Lucknow Super Giants,Gujarat Titans,"Wankhede Stadium, Mumbai",47,4,5,0,34,3,14,4.7,0,middle,158
+1304051,2022-03-29,Rajasthan Royals,Sunrisers Hyderabad,"Maharashtra Cricket Association Stadium, Pune",87,2,6,6,31,6,27,8.7,0,middle,210
+1304053,2022-03-31,Chennai Super Kings,Lucknow Super Giants,"Brabourne Stadium, Mumbai",106,2,15,3,22,6,24,10.6,0,middle,210
+1304054,2022-04-01,Punjab Kings,Kolkata Knight Riders,"Wankhede Stadium, Mumbai",85,5,6,5,25,6,20,8.5,0,middle,137
+1304056,2022-04-02,Gujarat Titans,Delhi Capitals,"Maharashtra Cricket Association Stadium, Pune",66,2,5,1,22,4,15,6.6,0,middle,171
+1304057,2022-04-03,Punjab Kings,Chennai Super Kings,"Brabourne Stadium, Mumbai",109,3,9,7,26,8,27,10.9,0,middle,180
+1304059,2022-04-05,Rajasthan Royals,Royal Challengers Bangalore,"Wankhede Stadium, Mumbai",76,2,2,4,21,4,29,7.6,0,middle,169
+1304060,2022-04-06,Mumbai Indians,Kolkata Knight Riders,"Maharashtra Cricket Association Stadium, Pune",54,2,3,2,28,1,15,5.4,0,middle,161
+1304061,2022-04-07,Delhi Capitals,Lucknow Super Giants,"Dr DY Patil Sports Academy, Mumbai",73,2,9,2,30,2,16,7.3,0,middle,149
+1304062,2022-04-08,Punjab Kings,Gujarat Titans,"Brabourne Stadium, Mumbai",86,2,10,3,24,2,37,8.6,0,middle,189
+1304063,2022-04-09,Chennai Super Kings,Sunrisers Hyderabad,"Dr DY Patil Sports Academy, Mumbai",68,2,8,0,26,0,23,6.8,0,middle,154
+1304066,2022-04-10,Rajasthan Royals,Lucknow Super Giants,"Wankhede Stadium, Mumbai",67,4,9,1,31,5,15,6.7,0,middle,165
+1304068,2022-04-12,Chennai Super Kings,Royal Challengers Bangalore,"Dr DY Patil Sports Academy, Mumbai",60,2,6,2,29,1,23,6.0,0,middle,216
+1304069,2022-04-13,Punjab Kings,Mumbai Indians,"Maharashtra Cricket Association Stadium, Pune",99,1,8,4,16,11,29,9.9,0,middle,198
+1304070,2022-04-14,Gujarat Titans,Rajasthan Royals,"Dr DY Patil Sports Academy, Mumbai",72,3,9,1,22,1,18,7.2,0,middle,192
+1304071,2022-04-15,Kolkata Knight Riders,Sunrisers Hyderabad,"Brabourne Stadium, Mumbai",70,4,7,2,29,6,23,7.0,0,middle,175
+1304073,2022-04-16,Royal Challengers Bangalore,Delhi Capitals,"Wankhede Stadium, Mumbai",82,4,11,2,27,3,40,8.2,0,middle,189
+1304074,2022-04-17,Punjab Kings,Sunrisers Hyderabad,"Dr DY Patil Sports Academy, Mumbai",70,4,9,2,31,0,19,7.0,0,middle,151
+1304077,2022-04-19,Royal Challengers Bangalore,Lucknow Super Giants,"Dr DY Patil Sports Academy, Mumbai",87,4,10,2,22,7,25,8.7,0,middle,181
+1304080,2022-04-22,Rajasthan Royals,Delhi Capitals,"Wankhede Stadium, Mumbai",87,0,8,5,25,2,36,8.7,0,middle,222
+1304082,2022-04-23,Royal Challengers Bangalore,Sunrisers Hyderabad,"Brabourne Stadium, Mumbai",49,7,5,0,42,10,12,4.9,0,middle,68
+1304081,2022-04-23,Gujarat Titans,Kolkata Knight Riders,"Dr DY Patil Sports Academy, Mumbai",78,1,5,3,22,4,17,7.8,1,middle,156
+1304083,2022-04-24,Lucknow Super Giants,Mumbai Indians,"Wankhede Stadium, Mumbai",72,1,5,3,23,1,34,7.2,0,late,168
+1304084,2022-04-25,Punjab Kings,Chennai Super Kings,"Wankhede Stadium, Mumbai",72,1,4,2,20,8,29,7.2,0,late,187
+1304085,2022-04-26,Rajasthan Royals,Royal Challengers Bangalore,"Maharashtra Cricket Association Stadium, Pune",69,4,6,4,33,2,20,6.9,0,late,144
+1304088,2022-04-29,Lucknow Super Giants,Punjab Kings,"Maharashtra Cricket Association Stadium, Pune",67,1,3,3,27,10,25,6.7,0,late,153
+1304090,2022-04-30,Rajasthan Royals,Mumbai Indians,"Dr DY Patil Sports Academy, Mumbai",73,2,8,2,29,3,20,7.3,0,late,158
+1304092,2022-05-01,Chennai Super Kings,Sunrisers Hyderabad,"Maharashtra Cricket Association Stadium, Pune",85,0,7,4,21,5,38,8.5,0,late,202
+1304091,2022-05-01,Lucknow Super Giants,Delhi Capitals,"Wankhede Stadium, Mumbai",94,1,10,3,16,4,33,9.4,1,late,195
+1304093,2022-05-02,Rajasthan Royals,Kolkata Knight Riders,"Wankhede Stadium, Mumbai",62,2,7,1,30,3,20,6.2,0,late,152
+1304095,2022-05-04,Royal Challengers Bangalore,Chennai Super Kings,"Maharashtra Cricket Association Stadium, Pune",79,3,7,2,23,7,17,7.9,0,late,173
+1304096,2022-05-05,Delhi Capitals,Sunrisers Hyderabad,"Brabourne Stadium, Mumbai",91,3,9,5,29,7,40,9.1,0,late,207
+1304098,2022-05-07,Punjab Kings,Rajasthan Royals,"Wankhede Stadium, Mumbai",88,1,11,3,25,5,32,8.8,1,late,189
+1304100,2022-05-08,Royal Challengers Bangalore,Sunrisers Hyderabad,"Wankhede Stadium, Mumbai",93,1,9,4,21,4,36,9.3,1,late,192
+1304101,2022-05-08,Chennai Super Kings,Delhi Capitals,"Dr DY Patil Sports Academy, Mumbai",100,0,8,5,15,5,39,10.0,0,late,208
+1304102,2022-05-09,Kolkata Knight Riders,Mumbai Indians,"Dr DY Patil Sports Academy, Mumbai",87,1,7,4,25,9,19,8.7,0,late,165
+1304103,2022-05-10,Gujarat Titans,Lucknow Super Giants,"Maharashtra Cricket Association Stadium, Pune",59,3,7,0,25,1,20,5.9,1,late,144
+1304104,2022-05-11,Rajasthan Royals,Delhi Capitals,"Dr DY Patil Sports Academy, Mumbai",68,2,7,2,25,2,19,6.8,0,late,160
+1304105,2022-05-12,Chennai Super Kings,Mumbai Indians,"Wankhede Stadium, Mumbai",65,6,7,1,37,13,30,6.5,0,late,97
+1304106,2022-05-13,Punjab Kings,Royal Challengers Bangalore,"Brabourne Stadium, Mumbai",105,3,7,8,21,3,19,10.5,0,late,209
+1304107,2022-05-14,Kolkata Knight Riders,Sunrisers Hyderabad,"Maharashtra Cricket Association Stadium, Pune",83,4,4,6,25,4,20,8.3,1,late,177
+1304109,2022-05-15,Rajasthan Royals,Lucknow Super Giants,"Brabourne Stadium, Mumbai",90,2,14,2,27,2,30,9.0,1,late,178
+1304108,2022-05-15,Chennai Super Kings,Gujarat Titans,"Wankhede Stadium, Mumbai",73,2,4,3,22,4,19,7.3,1,late,133
+1304110,2022-05-16,Delhi Capitals,Punjab Kings,"Dr DY Patil Sports Academy, Mumbai",86,2,7,4,21,1,19,8.6,0,late,159
+1304111,2022-05-17,Sunrisers Hyderabad,Mumbai Indians,"Wankhede Stadium, Mumbai",97,2,11,3,20,6,35,9.7,0,late,193
+1304112,2022-05-18,Lucknow Super Giants,Kolkata Knight Riders,"Dr DY Patil Sports Academy, Mumbai",83,0,5,5,23,1,35,8.3,1,late,210
+1304113,2022-05-19,Gujarat Titans,Royal Challengers Bangalore,"Wankhede Stadium, Mumbai",72,3,6,4,31,1,23,7.2,1,late,168
+1304114,2022-05-20,Chennai Super Kings,Rajasthan Royals,"Brabourne Stadium, Mumbai",94,3,12,4,26,2,11,9.4,1,late,150
+1304115,2022-05-21,Delhi Capitals,Mumbai Indians,"Wankhede Stadium, Mumbai",55,4,4,2,31,1,14,5.5,0,late,159
+1304116,2022-05-22,Sunrisers Hyderabad,Punjab Kings,"Wankhede Stadium, Mumbai",71,2,6,3,27,1,19,7.1,1,late,157
+1312197,2022-05-24,Rajasthan Royals,Gujarat Titans,"Eden Gardens, Kolkata",79,2,8,3,29,6,18,7.9,0,late,188
+1312198,2022-05-25,Royal Challengers Bangalore,Lucknow Super Giants,"Eden Gardens, Kolkata",84,2,9,3,26,2,24,8.4,0,late,207
+1312199,2022-05-27,Royal Challengers Bangalore,Rajasthan Royals,"Narendra Modi Stadium, Ahmedabad",74,1,6,2,25,10,22,7.4,0,late,157
+1312200,2022-05-29,Rajasthan Royals,Gujarat Titans,"Narendra Modi Stadium, Ahmedabad",71,2,8,2,27,1,17,7.1,1,late,130
+1359475,2023-03-31,Chennai Super Kings,Gujarat Titans,"Narendra Modi Stadium, Ahmedabad",93,3,8,7,27,2,29,9.3,0,late,178
+1359477,2023-04-01,Lucknow Super Giants,Delhi Capitals,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",89,1,2,7,21,1,43,8.9,0,late,193
+1359479,2023-04-02,Mumbai Indians,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",55,4,6,1,31,1,18,5.5,0,late,171
+1359481,2023-04-04,Delhi Capitals,Gujarat Titans,"Arun Jaitley Stadium, Delhi",78,4,10,0,31,15,15,7.8,0,late,162
+1359484,2023-04-07,Sunrisers Hyderabad,Lucknow Super Giants,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",63,4,6,1,23,2,15,6.3,1,late,121
+1359485,2023-04-08,Rajasthan Royals,Delhi Capitals,"Barsapara Cricket Stadium, Guwahati",103,2,18,1,22,3,24,10.3,0,late,199
+1359488,2023-04-09,Punjab Kings,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",73,5,11,1,33,4,26,7.3,0,late,143
+1359489,2023-04-10,Royal Challengers Bangalore,Lucknow Super Giants,"M Chinnaswamy Stadium, Bengaluru",87,0,6,4,15,4,25,8.7,0,late,212
+1359490,2023-04-11,Delhi Capitals,Mumbai Indians,"Arun Jaitley Stadium, Delhi",85,3,13,0,22,7,26,8.5,0,late,172
+1359491,2023-04-12,Rajasthan Royals,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk, Chennai",95,3,8,3,17,7,27,9.5,0,late,175
+1359492,2023-04-13,Punjab Kings,Gujarat Titans,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",75,3,11,1,31,7,16,7.5,0,late,153
+1359495,2023-04-15,Lucknow Super Giants,Punjab Kings,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",74,2,7,3,26,1,22,7.4,0,late,159
+1359494,2023-04-15,Royal Challengers Bangalore,Delhi Capitals,"M Chinnaswamy Stadium, Bengaluru",89,1,9,3,16,2,35,8.9,0,late,174
+1359497,2023-04-16,Gujarat Titans,Rajasthan Royals,"Narendra Modi Stadium, Ahmedabad",88,2,10,2,20,2,33,8.8,0,late,177
+1359498,2023-04-17,Chennai Super Kings,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",97,2,6,6,18,1,35,9.7,0,late,226
+1359500,2023-04-19,Lucknow Super Giants,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",79,0,6,4,26,4,36,7.9,0,late,154
+1359502,2023-04-20,Kolkata Knight Riders,Delhi Capitals,"Arun Jaitley Stadium, Delhi",64,4,7,2,31,4,25,6.4,0,late,127
+1359503,2023-04-21,Sunrisers Hyderabad,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk, Chennai",76,2,7,2,21,2,21,7.6,0,late,134
+1359505,2023-04-22,Punjab Kings,Mumbai Indians,"Wankhede Stadium, Mumbai",83,4,6,4,26,6,13,8.3,0,late,214
+1359507,2023-04-23,Chennai Super Kings,Kolkata Knight Riders,"Eden Gardens, Kolkata",94,1,6,6,21,0,22,9.4,0,late,235
+1359506,2023-04-23,Royal Challengers Bangalore,Rajasthan Royals,"M Chinnaswamy Stadium, Bengaluru",101,2,10,5,18,2,29,10.1,0,late,189
+1359508,2023-04-24,Delhi Capitals,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",72,5,8,2,28,3,15,7.2,1,late,144
+1359509,2023-04-25,Gujarat Titans,Mumbai Indians,"Narendra Modi Stadium, Ahmedabad",84,2,8,2,22,3,29,8.4,0,late,207
+1359510,2023-04-26,Kolkata Knight Riders,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",88,2,8,5,25,3,20,8.8,0,late,200
+1359512,2023-04-28,Lucknow Super Giants,Punjab Kings,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",128,2,14,8,23,7,45,12.8,0,late,257
+1359513,2023-04-29,Kolkata Knight Riders,Gujarat Titans,"Eden Gardens, Kolkata",84,2,8,4,26,2,18,8.4,0,late,179
+1359514,2023-04-29,Sunrisers Hyderabad,Delhi Capitals,"Arun Jaitley Stadium, Delhi",83,4,11,2,26,3,12,8.3,1,late,197
+1359516,2023-04-30,Rajasthan Royals,Mumbai Indians,"Wankhede Stadium, Mumbai",97,2,9,5,29,17,25,9.7,1,late,212
+1359515,2023-04-30,Chennai Super Kings,Punjab Kings,"MA Chidambaram Stadium, Chepauk, Chennai",90,1,12,2,22,4,28,9.0,1,late,200
+1359517,2023-05-01,Royal Challengers Bangalore,Lucknow Super Giants,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",65,1,4,1,19,2,16,6.5,1,late,126
+1359518,2023-05-02,Delhi Capitals,Gujarat Titans,"Narendra Modi Stadium, Ahmedabad",54,5,4,2,36,3,22,5.4,1,late,130
+1359520,2023-05-03,Punjab Kings,Mumbai Indians,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",78,2,9,1,22,4,20,7.8,0,late,214
+1359521,2023-05-04,Kolkata Knight Riders,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",90,3,11,3,26,5,36,9.0,1,late,171
+1359522,2023-05-05,Rajasthan Royals,Gujarat Titans,"Sawai Mansingh Stadium, Jaipur",72,5,7,2,25,3,11,7.2,1,late,118
+1359523,2023-05-06,Mumbai Indians,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk, Chennai",64,3,8,0,26,3,20,6.4,0,late,139
+1359526,2023-05-07,Rajasthan Royals,Sunrisers Hyderabad,"Sawai Mansingh Stadium, Jaipur",107,1,10,6,20,7,37,10.7,1,late,214
+1359527,2023-05-08,Punjab Kings,Kolkata Knight Riders,"Eden Gardens, Kolkata",82,3,12,1,26,9,18,8.2,1,late,179
+1359528,2023-05-09,Royal Challengers Bangalore,Mumbai Indians,"Wankhede Stadium, Mumbai",104,2,11,5,18,2,32,10.4,0,late,199
+1359529,2023-05-10,Chennai Super Kings,Delhi Capitals,"MA Chidambaram Stadium, Chepauk, Chennai",66,3,7,0,20,6,14,6.6,1,late,167
+1359530,2023-05-11,Kolkata Knight Riders,Rajasthan Royals,"Eden Gardens, Kolkata",76,2,5,4,24,2,32,7.6,0,late,149
+1359531,2023-05-12,Mumbai Indians,Gujarat Titans,"Wankhede Stadium, Mumbai",96,3,11,4,23,1,30,9.6,0,late,218
+1359532,2023-05-13,Sunrisers Hyderabad,Lucknow Super Giants,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",95,3,15,1,20,4,33,9.5,1,late,182
+1359535,2023-05-14,Chennai Super Kings,Kolkata Knight Riders,"MA Chidambaram Stadium, Chepauk, Chennai",68,3,6,1,20,0,11,6.8,1,late,144
+1359534,2023-05-14,Royal Challengers Bangalore,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",78,1,6,2,15,3,28,7.8,1,late,171
+1359537,2023-05-16,Lucknow Super Giants,Mumbai Indians,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",68,3,1,4,24,2,30,6.8,0,late,177
+1359538,2023-05-17,Delhi Capitals,Punjab Kings,"Himachal Pradesh Cricket Association Stadium, Dharamsala",93,0,11,3,21,2,22,9.3,0,late,213
+1359539,2023-05-18,Sunrisers Hyderabad,Royal Challengers Bangalore,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",81,2,10,2,22,1,25,8.1,0,late,186
+1359540,2023-05-19,Punjab Kings,Rajasthan Royals,"Himachal Pradesh Cricket Association Stadium, Dharamsala",78,4,6,4,27,3,25,7.8,0,late,187
+1359542,2023-05-20,Lucknow Super Giants,Kolkata Knight Riders,"Eden Gardens, Kolkata",73,4,5,3,27,6,18,7.3,0,late,176
+1359541,2023-05-20,Chennai Super Kings,Delhi Capitals,"Arun Jaitley Stadium, Delhi",87,0,7,4,17,2,27,8.7,1,late,223
+1370351,2023-05-24,Mumbai Indians,Lucknow Super Giants,"MA Chidambaram Stadium, Chepauk, Chennai",98,2,11,4,22,4,28,9.8,1,late,182
+1370352,2023-05-26,Gujarat Titans,Mumbai Indians,"Narendra Modi Stadium, Ahmedabad",91,1,7,3,14,3,32,9.1,0,late,233
+1422119,2024-03-22,Royal Challengers Bengaluru,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk, Chennai",75,3,9,1,23,3,27,7.5,1,late,173
+1422121,2024-03-23,Kolkata Knight Riders,Sunrisers Hyderabad,"Eden Gardens, Kolkata",77,4,3,5,26,3,28,7.7,0,late,208
+1422120,2024-03-23,Delhi Capitals,Punjab Kings,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",86,2,7,5,26,8,18,8.6,0,late,174
+1422123,2024-03-24,Gujarat Titans,Mumbai Indians,"Narendra Modi Stadium, Ahmedabad",82,2,9,1,22,7,26,8.2,0,late,168
+1422122,2024-03-24,Rajasthan Royals,Lucknow Super Giants,"Sawai Mansingh Stadium, Jaipur",89,2,6,5,18,2,30,8.9,1,late,193
+1422124,2024-03-25,Punjab Kings,Royal Challengers Bengaluru,"M Chinnaswamy Stadium, Bengaluru",78,2,9,3,27,2,28,7.8,0,late,176
+1422125,2024-03-26,Chennai Super Kings,Gujarat Titans,"MA Chidambaram Stadium, Chepauk, Chennai",104,1,12,4,18,4,30,10.4,0,late,206
+1422126,2024-03-27,Sunrisers Hyderabad,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",148,2,14,10,12,8,46,14.8,0,late,277
+1422127,2024-03-28,Rajasthan Royals,Delhi Capitals,"Sawai Mansingh Stadium, Jaipur",58,3,5,1,26,3,23,5.8,0,late,185
+1422128,2024-03-29,Royal Challengers Bengaluru,Kolkata Knight Riders,"M Chinnaswamy Stadium, Bengaluru",85,2,6,5,24,1,21,8.5,0,late,182
+1422129,2024-03-30,Lucknow Super Giants,Punjab Kings,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",88,3,6,5,21,1,27,8.8,1,late,199
+1422131,2024-03-31,Delhi Capitals,Chennai Super Kings,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",95,1,9,4,19,6,20,9.5,1,late,191
+1422130,2024-03-31,Sunrisers Hyderabad,Gujarat Titans,"Narendra Modi Stadium, Ahmedabad",74,3,7,2,25,3,14,7.4,1,late,162
+1422132,2024-04-01,Mumbai Indians,Rajasthan Royals,"Wankhede Stadium, Mumbai",77,5,8,3,31,2,18,7.7,0,late,125
+1422135,2024-04-04,Gujarat Titans,Punjab Kings,"Narendra Modi Stadium, Ahmedabad",83,2,11,1,23,6,26,8.3,0,late,199
+1422137,2024-04-06,Royal Challengers Bengaluru,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",88,0,6,4,18,8,28,8.8,0,late,183
+1422139,2024-04-07,Lucknow Super Giants,Gujarat Titans,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",74,2,7,1,24,4,20,7.4,1,late,163
+1422138,2024-04-07,Mumbai Indians,Delhi Capitals,"Wankhede Stadium, Mumbai",105,2,12,4,21,6,25,10.5,0,late,234
+1426262,2024-04-10,Rajasthan Royals,Gujarat Titans,"Sawai Mansingh Stadium, Jaipur",73,2,8,1,26,1,24,7.3,0,late,196
+1426263,2024-04-11,Royal Challengers Bengaluru,Mumbai Indians,"Wankhede Stadium, Mumbai",89,2,8,4,24,3,35,8.9,0,late,196
+1426265,2024-04-13,Punjab Kings,Rajasthan Royals,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",53,4,4,0,25,4,11,5.3,0,late,147
+1426266,2024-04-14,Lucknow Super Giants,Kolkata Knight Riders,"Eden Gardens, Kolkata",72,2,8,1,22,3,18,7.2,0,late,161
+1426268,2024-04-15,Sunrisers Hyderabad,Royal Challengers Bengaluru,"M Chinnaswamy Stadium, Bengaluru",128,1,8,10,14,5,31,12.8,0,late,287
+1426270,2024-04-17,Gujarat Titans,Delhi Capitals,"Narendra Modi Stadium, Ahmedabad",61,6,8,0,34,9,22,6.1,0,late,89
+1426271,2024-04-18,Mumbai Indians,Punjab Kings,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",86,1,8,4,20,0,28,8.6,0,late,192
+1426272,2024-04-19,Chennai Super Kings,Lucknow Super Giants,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",81,3,10,1,20,0,24,8.1,0,late,176
+1426275,2024-04-21,Punjab Kings,Gujarat Titans,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",74,3,7,3,28,2,11,7.4,1,late,142
+1426276,2024-04-22,Mumbai Indians,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",72,4,7,2,25,5,22,7.2,1,late,179
+1426278,2024-04-24,Delhi Capitals,Gujarat Titans,"Arun Jaitley Stadium, Delhi",80,3,9,3,26,3,31,8.0,0,late,224
+1426280,2024-04-26,Kolkata Knight Riders,Punjab Kings,"Eden Gardens, Kolkata",137,0,15,8,17,7,54,13.7,0,late,261
+1426282,2024-04-27,Lucknow Super Giants,Rajasthan Royals,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",94,2,12,2,22,2,40,9.4,0,late,196
+1426283,2024-04-28,Gujarat Titans,Royal Challengers Bengaluru,"Narendra Modi Stadium, Ahmedabad",82,2,7,3,22,6,35,8.2,0,late,200
+1426285,2024-04-29,Delhi Capitals,Kolkata Knight Riders,"Eden Gardens, Kolkata",93,4,10,4,24,5,25,9.3,1,late,153
+1426286,2024-04-30,Mumbai Indians,Lucknow Super Giants,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",57,4,5,1,33,6,21,5.7,0,late,144
+1426287,2024-05-01,Chennai Super Kings,Punjab Kings,"MA Chidambaram Stadium, Chepauk, Chennai",71,3,9,0,21,6,11,7.1,0,late,162
+1426288,2024-05-02,Sunrisers Hyderabad,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",75,2,6,4,26,2,31,7.5,1,late,201
+1426290,2024-05-04,Gujarat Titans,Royal Challengers Bengaluru,"M Chinnaswamy Stadium, Bengaluru",61,3,7,1,30,5,27,6.1,0,late,147
+1426292,2024-05-05,Kolkata Knight Riders,Lucknow Super Giants,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",110,1,13,5,18,2,29,11.0,0,late,235
+1426293,2024-05-06,Sunrisers Hyderabad,Mumbai Indians,"Wankhede Stadium, Mumbai",88,2,10,2,22,7,21,8.8,0,late,173
+1426294,2024-05-07,Delhi Capitals,Rajasthan Royals,"Arun Jaitley Stadium, Delhi",115,3,13,6,18,1,31,11.5,0,late,221
+1426295,2024-05-08,Lucknow Super Giants,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",57,3,1,3,25,1,27,5.7,1,late,165
+1426297,2024-05-10,Gujarat Titans,Chennai Super Kings,"Narendra Modi Stadium, Ahmedabad",107,0,7,6,12,2,35,10.7,0,late,231
+1426299,2024-05-12,Rajasthan Royals,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk, Chennai",61,2,5,2,29,2,15,6.1,1,late,141
+1426302,2024-05-14,Delhi Capitals,Lucknow Super Giants,"Arun Jaitley Stadium, Delhi",106,2,9,6,23,7,27,10.6,0,late,208
+1426303,2024-05-15,Rajasthan Royals,Punjab Kings,"Barsapara Cricket Stadium, Guwahati",58,3,7,1,31,0,17,5.8,1,late,144
+1426306,2024-05-18,Royal Challengers Bengaluru,Chennai Super Kings,"M Chinnaswamy Stadium, Bengaluru",78,1,5,5,26,1,26,7.8,0,late,218
+1426309,2024-05-21,Sunrisers Hyderabad,Kolkata Knight Riders,"Narendra Modi Stadium, Ahmedabad",92,4,10,2,18,5,42,9.2,1,late,159
+1426310,2024-05-22,Royal Challengers Bengaluru,Rajasthan Royals,"Narendra Modi Stadium, Ahmedabad",76,2,6,3,21,3,20,7.6,0,late,172
+1426312,2024-05-26,Sunrisers Hyderabad,Kolkata Knight Riders,"MA Chidambaram Stadium, Chepauk, Chennai",61,4,6,1,29,7,14,6.1,1,late,113

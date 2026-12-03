@@ -1,0 +1,401 @@
+match_id,date,batting_team,bowling_team,venue,runs_10,wkts_10,fours_10,sixes_10,dots_10,extras_10,runs_last3,crr_10,won_toss,period,final_total
+211048,2005-02-17,Australia,New Zealand,Eden Park,89,4,8,3,16,5,25,8.9,1,early,214
+211028,2005-06-13,England,Australia,The Rose Bowl,93,2,11,1,17,5,35,9.3,1,early,179
+222678,2005-10-21,South Africa,New Zealand,New Wanderers Stadium,88,1,12,2,26,4,22,8.8,0,early,133
+226374,2006-01-09,Australia,South Africa,"Brisbane Cricket Ground, Woolloongabba",92,1,7,4,21,12,33,9.2,1,early,209
+238195,2006-02-24,South Africa,Australia,New Wanderers Stadium,83,1,8,2,24,12,24,8.3,1,early,201
+225271,2006-06-15,Sri Lanka,England,The Rose Bowl,84,3,8,3,26,7,16,8.4,1,early,163
+225263,2006-08-28,England,Pakistan,County Ground,60,4,9,0,29,4,16,6.0,1,early,144
+255954,2006-12-01,South Africa,India,New Wanderers Stadium,57,4,7,1,39,9,23,5.7,1,early,126
+249227,2007-01-09,Australia,England,Sydney Cricket Ground,117,2,10,8,21,2,34,11.7,1,early,221
+258463,2007-06-28,West Indies,England,Kennington Oval,97,1,13,2,22,3,22,9.7,1,early,208
+258464,2007-06-29,West Indies,England,Kennington Oval,78,2,11,1,28,4,26,7.8,1,early,169
+306989,2007-09-02,Pakistan,Bangladesh,Gymkhana Club Ground,92,1,7,4,21,1,19,9.2,0,early,191
+306991,2007-09-04,Kenya,Pakistan,Gymkhana Club Ground,44,5,3,0,37,8,9,4.4,1,early,92
+287853,2007-09-11,West Indies,South Africa,New Wanderers Stadium,109,0,7,6,17,11,41,10.9,0,early,205
+287854,2007-09-12,Kenya,New Zealand,Kingsmead,38,5,5,0,43,4,10,3.8,0,early,73
+287856,2007-09-12,Australia,Zimbabwe,Newlands,51,4,5,0,35,5,19,5.1,1,early,138
+287858,2007-09-13,England,Zimbabwe,Newlands,93,3,7,3,15,1,27,9.3,1,early,188
+287857,2007-09-13,West Indies,Bangladesh,New Wanderers Stadium,69,1,6,2,30,9,31,6.9,0,early,164
+287861,2007-09-14,England,Australia,Newlands,64,3,7,1,29,2,22,6.4,1,early,135
+287860,2007-09-14,Sri Lanka,Kenya,New Wanderers Stadium,101,2,11,3,19,5,36,10.1,0,early,260
+287865,2007-09-16,New Zealand,India,New Wanderers Stadium,77,2,10,1,25,8,20,7.7,0,early,190
+287867,2007-09-16,South Africa,England,Newlands,68,3,9,1,32,6,19,6.8,0,early,154
+287868,2007-09-17,Pakistan,Sri Lanka,New Wanderers Stadium,69,3,6,2,27,5,32,6.9,0,early,189
+287871,2007-09-18,Sri Lanka,Bangladesh,New Wanderers Stadium,61,3,5,0,25,6,15,6.1,0,early,147
+287870,2007-09-18,Australia,Pakistan,New Wanderers Stadium,85,3,13,0,21,7,14,8.5,0,early,164
+287872,2007-09-19,New Zealand,South Africa,Kingsmead,76,3,7,2,23,4,17,7.6,0,early,153
+287873,2007-09-19,India,England,Kingsmead,90,0,4,4,21,12,34,9.0,1,early,218
+287876,2007-09-20,India,South Africa,Kingsmead,57,3,6,1,32,3,20,5.7,1,early,153
+287877,2007-09-22,New Zealand,Pakistan,Newlands,72,1,4,2,20,3,26,7.2,1,early,143
+287878,2007-09-22,India,Australia,Kingsmead,60,2,6,2,30,1,21,6.0,1,early,188
+297800,2007-10-20,Australia,India,Brabourne Stadium,81,2,12,2,28,1,21,8.1,1,early,166
+291343,2007-12-11,Australia,New Zealand,Western Australia Cricket Association Ground,73,3,8,1,25,2,18,7.3,1,early,186
+300435,2008-02-05,England,New Zealand,Eden Park,86,4,10,2,20,1,19,8.6,0,early,184
+300436,2008-02-07,England,New Zealand,Jade Stadium,84,4,9,4,26,2,13,8.4,1,early,193
+343764,2008-04-20,Pakistan,Bangladesh,National Stadium,90,3,9,1,17,5,21,9.0,1,early,203
+296903,2008-06-13,New Zealand,England,Old Trafford,59,3,6,2,36,0,19,5.9,0,early,123
+354456,2008-08-03,Bermuda,Scotland,"Civil Service Cricket Club, Stormont",44,3,4,1,36,2,14,4.4,0,early,99
+361531,2008-08-04,Scotland,Netherlands,"Civil Service Cricket Club, Stormont",55,0,4,2,32,3,16,5.5,0,early,107
+361530,2008-08-04,Kenya,Ireland,"Civil Service Cricket Club, Stormont",48,5,4,0,33,10,21,4.8,0,early,67
+361656,2008-10-11,Sri Lanka,Pakistan,Maple Leaf North-West Ground,74,2,10,0,23,3,17,7.4,0,early,137
+366707,2008-12-26,New Zealand,West Indies,"Eden Park, Auckland",73,3,7,2,26,5,19,7.3,1,early,155
+351694,2009-01-11,Australia,South Africa,Melbourne Cricket Ground,101,2,8,5,19,2,27,10.1,1,early,182
+351695,2009-01-13,South Africa,Australia,"Brisbane Cricket Ground, Woolloongabba",59,3,2,1,22,7,19,5.9,1,early,157
+351696,2009-02-15,Australia,New Zealand,Sydney Cricket Ground,67,3,7,0,23,2,15,6.7,1,early,150
+386494,2009-02-25,India,New Zealand,AMI Stadium,83,6,1,10,31,3,25,8.3,0,early,162
+366622,2009-02-27,India,New Zealand,Westpac Stadium,64,3,7,2,30,2,9,6.4,0,early,149
+352674,2009-03-15,England,West Indies,"Queen's Park Oval, Port of Spain",73,3,8,0,23,12,18,7.3,0,early,121
+350475,2009-03-27,Australia,South Africa,New Wanderers Stadium,71,5,5,3,26,4,24,7.1,0,early,166
+350476,2009-03-29,South Africa,Australia,SuperSport Park,70,2,4,3,28,4,26,7.0,0,early,156
+355993,2009-06-06,Australia,West Indies,Kennington Oval,63,3,6,1,30,5,23,6.3,1,early,169
+355994,2009-06-06,India,Bangladesh,Trent Bridge,76,1,6,2,19,1,17,7.6,1,early,180
+355996,2009-06-07,England,Pakistan,Kennington Oval,90,2,11,2,26,7,14,9.0,0,early,185
+355999,2009-06-09,Pakistan,Netherlands,Lord's,81,2,7,3,24,3,27,8.1,1,early,175
+356000,2009-06-09,South Africa,New Zealand,Lord's,61,1,6,1,25,3,12,6.1,0,early,128
+356002,2009-06-10,Sri Lanka,West Indies,Trent Bridge,105,0,12,4,19,5,31,10.5,0,early,192
+356005,2009-06-12,Sri Lanka,Pakistan,Lord's,86,1,10,1,21,13,13,8.6,1,early,150
+356006,2009-06-12,India,West Indies,Lord's,54,3,4,0,27,3,10,5.4,1,early,153
+356008,2009-06-13,New Zealand,Pakistan,Kennington Oval,56,4,5,1,28,2,15,5.6,1,early,99
+356010,2009-06-14,England,India,Lord's,71,1,8,1,26,2,20,7.1,0,early,153
+356015,2009-06-18,Pakistan,South Africa,Trent Bridge,68,2,8,1,26,2,18,6.8,1,early,149
+356017,2009-06-21,Sri Lanka,Pakistan,Lord's,54,4,6,1,31,1,15,5.4,1,early,138
+401076,2009-08-02,Bangladesh,West Indies,"Warner Park, Basseterre",62,6,7,2,31,0,16,6.2,1,early,118
+403385,2009-09-02,New Zealand,Sri Lanka,R Premadasa Stadium,63,2,6,1,25,2,17,6.3,1,early,141
+426723,2009-11-12,Pakistan,New Zealand,Dubai International Cricket Stadium,79,2,7,4,28,1,26,7.9,0,early,161
+426724,2009-11-13,Pakistan,New Zealand,Dubai International Cricket Stadium,73,2,9,2,31,3,20,7.3,1,early,153
+387564,2009-11-15,South Africa,England,SuperSport Park,131,0,10,11,19,4,49,13.1,1,early,241
+430885,2009-12-12,Sri Lanka,India,"Punjab Cricket Association Stadium, Mohali",107,2,13,2,21,16,24,10.7,1,early,206
+423782,2010-02-03,Bangladesh,New Zealand,Seddon Park,52,5,6,1,32,2,10,5.2,1,early,78
+439497,2010-02-09,Canada,Netherlands,Dubai International Cricket Stadium,73,4,7,0,21,2,9,7.3,1,early,142
+439499,2010-02-10,Canada,Kenya,Dubai International Cricket Stadium,62,3,4,3,28,1,22,6.2,0,early,138
+439510,2010-02-13,Ireland,Netherlands,Dubai International Cricket Stadium,65,3,4,1,23,4,19,6.5,1,early,151
+440945,2010-02-19,Pakistan,England,Dubai International Cricket Stadium,48,4,4,0,34,3,20,4.8,1,early,129
+406197,2010-02-21,Australia,West Indies,Bellerive Oval,97,3,8,6,20,0,23,9.7,1,early,179
+406198,2010-02-23,West Indies,Australia,Sydney Cricket Ground,59,4,4,1,31,9,17,5.9,1,early,138
+423787,2010-02-26,New Zealand,Australia,Westpac Stadium,49,3,5,0,32,1,15,4.9,1,early,118
+423788,2010-02-28,New Zealand,Australia,AMI Stadium,73,3,9,2,31,7,11,7.3,1,early,214
+439139,2010-02-28,Zimbabwe,West Indies,"Queen's Park Oval, Port of Spain",30,4,2,0,44,6,14,3.0,1,early,105
+412678,2010-04-30,Sri Lanka,New Zealand,Providence Stadium,54,2,4,1,27,3,14,5.4,1,early,135
+412677,2010-04-30,West Indies,Ireland,Providence Stadium,69,2,4,2,25,2,22,6.9,1,early,138
+412680,2010-05-01,Pakistan,Bangladesh,"Beausejour Stadium, Gros Islet",80,0,11,0,20,3,25,8.0,1,early,172
+412683,2010-05-02,Australia,Pakistan,"Beausejour Stadium, Gros Islet",86,2,8,4,24,0,30,8.6,1,early,191
+412682,2010-05-02,India,South Africa,"Beausejour Stadium, Gros Islet",67,2,5,2,30,3,28,6.7,0,early,186
+412681,2010-05-04,England,Ireland,Providence Stadium,49,4,4,0,31,3,14,4.9,0,early,120
+412689,2010-05-06,Pakistan,England,"Kensington Oval, Bridgetown",76,2,8,2,24,4,20,7.6,0,early,147
+412691,2010-05-07,Australia,India,"Kensington Oval, Bridgetown",95,0,3,9,22,0,37,9.5,0,early,184
+412692,2010-05-07,Sri Lanka,West Indies,"Kensington Oval, Bridgetown",82,1,9,3,25,4,27,8.2,1,early,195
+412693,2010-05-08,New Zealand,Pakistan,"Kensington Oval, Bridgetown",61,4,6,0,30,11,15,6.1,0,early,133
+412695,2010-05-09,West Indies,India,"Kensington Oval, Bridgetown",67,0,4,3,28,3,29,6.7,0,early,169
+412696,2010-05-09,Australia,Sri Lanka,"Kensington Oval, Bridgetown",65,4,6,1,27,4,21,6.5,1,early,168
+412697,2010-05-10,Pakistan,South Africa,"Beausejour Stadium, Gros Islet",50,3,4,1,34,3,27,5.0,1,early,148
+412698,2010-05-10,New Zealand,England,"Beausejour Stadium, Gros Islet",63,2,6,1,25,4,19,6.3,1,early,149
+412700,2010-05-11,West Indies,Australia,"Beausejour Stadium, Gros Islet",61,5,7,0,27,5,15,6.1,1,early,105
+412699,2010-05-11,India,Sri Lanka,"Beausejour Stadium, Gros Islet",90,1,10,0,14,4,25,9.0,1,early,163
+412701,2010-05-13,Sri Lanka,England,"Beausejour Stadium, Gros Islet",55,4,7,0,29,1,16,5.5,1,early,128
+412702,2010-05-14,Pakistan,Australia,"Beausejour Stadium, Gros Islet",85,1,10,2,27,4,30,8.5,0,early,191
+412703,2010-05-16,Australia,England,"Kensington Oval, Bridgetown",47,4,2,0,26,5,13,4.7,0,early,147
+447539,2010-05-20,South Africa,West Indies,"Sir Vivian Richards Stadium, North Sound",49,3,3,1,33,3,12,4.9,0,early,120
+456991,2010-05-22,New Zealand,Sri Lanka,Central Broward Regional Park Stadium Turf Ground,54,3,6,1,33,1,17,5.4,1,early,120
+456992,2010-05-23,New Zealand,Sri Lanka,Central Broward Regional Park Stadium Turf Ground,51,5,4,0,29,2,25,5.1,1,early,81
+452153,2010-06-12,Zimbabwe,India,Harare Sports Club,73,3,7,2,23,5,16,7.3,0,early,111
+426392,2010-07-05,Pakistan,Australia,Edgbaston,67,4,3,3,29,9,21,6.7,1,early,167
+426393,2010-07-06,Pakistan,Australia,Edgbaston,79,3,10,1,28,9,18,7.9,1,early,162
+426417,2010-09-05,Pakistan,England,Sophia Gardens,61,3,5,0,28,0,11,6.1,0,early,126
+426418,2010-09-07,Pakistan,England,Sophia Gardens,37,4,2,1,38,0,11,3.7,1,early,89
+463142,2010-10-10,South Africa,Zimbabwe,De Beers Diamond Oval,86,3,13,1,25,5,23,8.6,1,early,194
+478279,2010-10-26,Pakistan,South Africa,Sheikh Zayed Stadium,77,4,6,3,29,8,31,7.7,1,early,119
+446956,2010-10-31,Australia,Sri Lanka,Western Australia Cricket Association Ground,43,4,1,1,30,2,12,4.3,1,early,133
+473918,2010-12-26,Pakistan,New Zealand,Eden Park,70,6,8,3,33,3,8,7.0,0,early,143
+473919,2010-12-28,New Zealand,Pakistan,Seddon Park,83,1,4,4,25,9,29,8.3,0,early,185
+473920,2010-12-30,Pakistan,New Zealand,AMI Stadium,86,1,14,1,24,0,10,8.6,1,early,183
+463149,2011-01-09,India,South Africa,Moses Mabhida Stadium,81,2,11,1,19,2,18,8.1,1,early,168
+446961,2011-01-14,Australia,England,Melbourne Cricket Ground,73,3,5,3,25,1,10,7.3,1,early,147
+516204,2011-08-06,Sri Lanka,Australia,Pallekele International Cricket Stadium,76,2,9,1,22,7,25,7.6,0,early,198
+516205,2011-08-08,Sri Lanka,Australia,Pallekele International Cricket Stadium,89,3,13,1,20,0,30,8.9,1,early,157
+523735,2011-09-16,Pakistan,Zimbabwe,Harare Sports Club,97,1,11,2,21,13,23,9.7,0,early,198
+523736,2011-09-18,Pakistan,Zimbabwe,Harare Sports Club,67,3,8,1,26,0,30,6.7,1,early,141
+525816,2011-09-23,West Indies,England,Kennington Oval,66,2,6,2,28,1,11,6.6,0,early,125
+514023,2011-10-13,South Africa,Australia,Newlands,58,2,5,1,31,6,18,5.8,1,early,146
+527012,2011-10-15,Zimbabwe,New Zealand,Harare Sports Club,57,3,6,1,29,0,18,5.7,0,early,123
+521217,2011-10-29,India,England,Eden Gardens,65,3,6,2,29,1,27,6.5,1,early,120
+518954,2012-02-01,Australia,India,Stadium Australia,79,2,3,4,24,1,21,7.9,0,early,171
+520596,2012-02-14,Zimbabwe,New Zealand,Seddon Park,98,1,6,7,20,2,22,9.8,1,early,200
+520597,2012-02-17,South Africa,New Zealand,Westpac Stadium,57,4,3,2,23,5,13,5.7,0,early,147
+520598,2012-02-19,New Zealand,South Africa,Seddon Park,79,1,11,2,28,3,26,7.9,0,early,173
+543883,2012-02-22,Kenya,Ireland,Mombasa Sports Club Ground,48,4,6,1,38,0,16,4.8,0,early,107
+520599,2012-02-22,South Africa,New Zealand,Eden Park,79,3,5,4,20,1,20,7.9,0,early,165
+531635,2012-02-23,Pakistan,England,Dubai International Cricket Stadium,73,3,7,1,24,5,16,7.3,0,early,144
+543884,2012-02-23,Kenya,Ireland,Mombasa Sports Club Ground,56,2,4,0,27,8,16,5.6,1,early,131
+543885,2012-02-24,Ireland,Kenya,Mombasa Sports Club Ground,47,3,5,0,35,3,17,4.7,1,early,107
+531636,2012-02-25,England,Pakistan,Dubai International Cricket Stadium,79,4,9,2,23,2,29,7.9,1,early,150
+531637,2012-02-27,England,Pakistan,Sheikh Zayed Stadium,62,3,5,1,21,1,14,6.2,1,early,129
+546414,2012-03-14,Kenya,Ireland,Dubai International Cricket Stadium,43,6,3,0,36,14,10,4.3,1,early,71
+546442,2012-03-18,Ireland,Scotland,Dubai International Cricket Stadium,77,4,8,2,28,10,14,7.7,1,early,159
+546462,2012-03-22,Canada,Ireland,Dubai International Cricket Stadium,53,3,5,0,26,6,15,5.3,1,early,106
+540173,2012-03-27,West Indies,Australia,"Beausejour Stadium, Gros Islet",63,2,10,0,30,2,21,6.3,1,middle,150
+540174,2012-03-30,West Indies,Australia,"Kensington Oval, Bridgetown",110,3,12,5,24,9,34,11.0,1,middle,160
+562437,2012-06-01,Sri Lanka,Pakistan,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa",53,4,5,0,34,3,14,5.3,1,middle,132
+534208,2012-06-24,West Indies,England,Trent Bridge,57,3,6,1,31,4,24,5.7,1,middle,172
+560921,2012-06-30,West Indies,New Zealand,Central Broward Regional Park Stadium Turf Ground,67,1,6,2,31,9,21,6.7,0,middle,209
+567205,2012-07-25,Netherlands,Bangladesh,Sportpark Westvliet,61,4,5,1,25,5,13,6.1,1,middle,144
+573672,2012-07-26,Bangladesh,Netherlands,Sportpark Westvliet,57,3,6,0,26,0,22,5.7,1,middle,128
+571148,2012-09-05,Australia,Pakistan,Dubai International Cricket Stadium,51,4,3,0,28,3,13,5.1,0,middle,89
+571149,2012-09-07,Pakistan,Australia,Dubai International Cricket Stadium,61,1,8,0,27,2,17,6.1,1,middle,151
+534233,2012-09-08,England,South Africa,Riverside Ground,64,3,7,1,27,2,17,6.4,0,middle,118
+565820,2012-09-11,New Zealand,India,"MA Chidambaram Stadium, Chepauk",69,2,7,2,25,2,29,6.9,0,middle,167
+533272,2012-09-18,Sri Lanka,Zimbabwe,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa",76,2,9,0,23,8,21,7.6,0,middle,182
+533273,2012-09-19,Ireland,Australia,R Premadasa Stadium,46,4,5,0,34,1,13,4.6,1,middle,123
+533275,2012-09-20,Zimbabwe,South Africa,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa",51,3,4,0,28,5,25,5.1,0,middle,93
+533276,2012-09-21,New Zealand,Bangladesh,Pallekele International Cricket Stadium,75,1,5,2,25,7,30,7.5,0,middle,191
+533281,2012-09-23,India,England,R Premadasa Stadium,80,1,10,0,16,6,22,8.0,0,middle,170
+533280,2012-09-23,Pakistan,New Zealand,Pallekele International Cricket Stadium,92,1,7,5,21,3,31,9.2,1,middle,177
+533283,2012-09-25,Bangladesh,Pakistan,Pallekele International Cricket Stadium,90,2,13,1,29,8,25,9.0,1,middle,175
+533284,2012-09-27,New Zealand,Sri Lanka,Pallekele International Cricket Stadium,80,1,8,2,22,3,25,8.0,1,middle,174
+533287,2012-09-28,India,Australia,R Premadasa Stadium,70,2,8,1,21,2,14,7.0,1,middle,140
+533286,2012-09-28,South Africa,Pakistan,R Premadasa Stadium,47,3,3,1,30,2,16,4.7,1,middle,133
+533289,2012-09-29,West Indies,Sri Lanka,Pallekele International Cricket Stadium,53,2,6,1,33,2,20,5.3,1,middle,129
+533290,2012-09-30,South Africa,Australia,R Premadasa Stadium,64,3,6,1,22,2,22,6.4,0,middle,146
+533293,2012-10-01,Sri Lanka,England,Pallekele International Cricket Stadium,74,1,7,2,24,3,21,7.4,0,middle,169
+533295,2012-10-02,India,South Africa,R Premadasa Stadium,68,4,4,3,29,9,23,6.8,0,middle,152
+533297,2012-10-05,West Indies,Australia,R Premadasa Stadium,74,2,5,5,28,5,21,7.4,1,middle,205
+533298,2012-10-07,West Indies,Sri Lanka,R Premadasa Stadium,32,2,1,0,37,4,14,3.2,1,middle,137
+587476,2012-12-10,West Indies,Bangladesh,Shere Bangla National Stadium,81,2,9,4,29,2,32,8.1,1,middle,197
+565810,2012-12-20,England,India,Subrata Roy Sahara Stadium,89,1,10,3,22,2,23,8.9,0,middle,157
+565811,2012-12-22,India,England,Wankhede Stadium,86,3,8,1,19,14,21,8.6,0,middle,177
+589306,2012-12-25,India,Pakistan,M Chinnaswamy Stadium,75,0,6,2,20,2,25,7.5,0,middle,133
+589307,2012-12-28,India,Pakistan,"Sardar Patel Stadium, Motera",72,2,10,0,19,1,19,7.2,0,middle,192
+573019,2013-01-26,Australia,Sri Lanka,Stadium Australia,58,3,2,2,27,2,23,5.8,1,middle,137
+569237,2013-02-09,England,New Zealand,Eden Park,109,3,9,8,26,5,38,10.9,0,middle,214
+569238,2013-02-12,New Zealand,England,Seddon Park,84,1,5,5,19,1,22,8.4,0,middle,192
+573027,2013-02-13,West Indies,Australia,"Brisbane Cricket Ground, Woolloongabba",87,1,8,2,18,2,34,8.7,1,middle,191
+569239,2013-02-15,New Zealand,England,Westpac Stadium,63,2,6,0,21,0,24,6.3,0,middle,139
+593986,2013-03-02,Zimbabwe,West Indies,"Sir Vivian Richards Stadium, North Sound",56,3,8,1,35,2,17,5.6,1,middle,130
+593987,2013-03-03,West Indies,Zimbabwe,"Sir Vivian Richards Stadium, North Sound",64,2,3,2,23,5,19,6.4,1,middle,158
+567367,2013-03-03,Pakistan,South Africa,SuperSport Park,99,1,12,4,24,4,35,9.9,1,middle,195
+592268,2013-03-15,Kenya,Canada,ICC Global Cricket Academy,54,6,5,1,36,5,10,5.4,1,middle,126
+592269,2013-03-16,Kenya,Canada,ICC Global Cricket Academy,63,3,6,0,27,6,17,6.3,1,middle,139
+602477,2013-03-31,Sri Lanka,Bangladesh,Pallekele International Cricket Stadium,86,3,6,3,22,13,15,8.6,0,middle,198
+592276,2013-04-20,Netherlands,Kenya,Wanderers Cricket Ground,73,5,6,4,31,1,13,7.3,0,middle,113
+623571,2013-05-11,Zimbabwe,Bangladesh,Queens Sports Club,84,2,10,1,21,7,26,8.4,1,middle,168
+566926,2013-06-25,New Zealand,England,Kennington Oval,104,1,10,5,21,3,42,10.4,0,middle,201
+645645,2013-07-27,West Indies,Pakistan,"Arnos Vale Ground, Kingstown",65,4,7,3,32,0,17,6.5,1,middle,152
+645647,2013-07-28,Pakistan,West Indies,"Arnos Vale Ground, Kingstown",55,3,5,0,29,4,14,5.5,1,middle,135
+635658,2013-08-02,South Africa,Sri Lanka,R Premadasa Stadium,50,3,5,0,31,6,23,5.0,1,middle,115
+635660,2013-08-06,South Africa,Sri Lanka,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa",72,2,8,2,31,6,27,7.2,1,middle,163
+659545,2013-08-23,Pakistan,Zimbabwe,Harare Sports Club,57,3,2,0,28,12,14,5.7,0,middle,161
+659547,2013-08-24,Pakistan,Zimbabwe,Harare Sports Club,69,1,6,3,31,4,26,6.9,0,middle,179
+566937,2013-08-29,Australia,England,The Rose Bowl,122,1,11,8,17,3,51,12.2,0,middle,248
+566938,2013-08-31,England,Australia,Riverside Ground,94,0,13,2,20,3,20,9.4,0,middle,195
+649101,2013-11-13,Pakistan,South Africa,Dubai International Cricket Stadium,41,5,4,0,36,2,19,4.1,1,middle,98
+649103,2013-11-15,South Africa,Pakistan,Dubai International Cricket Stadium,67,1,9,0,23,2,18,6.7,1,middle,150
+660113,2013-11-16,Ireland,Canada,Sheikh Zayed Stadium,75,2,10,0,25,11,24,7.5,0,middle,168
+660149,2013-11-19,Kenya,Scotland,ICC Academy,92,5,12,3,24,5,19,9.2,1,middle,183
+668969,2013-11-21,New Zealand,Sri Lanka,Pallekele International Cricket Stadium,62,3,5,1,26,1,16,6.2,0,middle,142
+685729,2013-11-22,Pakistan,South Africa,Newlands,62,2,4,2,29,1,19,6.2,1,middle,176
+660173,2013-11-22,Scotland,Netherlands,ICC Academy,69,3,7,1,27,1,16,6.9,0,middle,165
+660209,2013-11-26,Kenya,Canada,Sharjah Cricket Stadium,81,2,13,1,27,4,20,8.1,1,middle,146
+660223,2013-11-28,Scotland,Netherlands,Sheikh Zayed Stadium,68,2,7,2,31,3,19,6.8,1,middle,147
+657635,2013-12-13,Sri Lanka,Pakistan,Dubai International Cricket Stadium,90,0,12,2,20,2,35,9.0,0,middle,211
+661695,2014-01-11,New Zealand,West Indies,Eden Park,70,3,7,1,21,1,12,7.0,1,middle,189
+661697,2014-01-15,West Indies,New Zealand,Westpac Stadium,66,3,7,3,33,2,17,6.6,1,middle,159
+636164,2014-01-29,Australia,England,Bellerive Oval,104,0,8,6,20,3,40,10.4,1,middle,213
+636165,2014-01-31,England,Australia,Melbourne Cricket Ground,70,5,11,0,26,1,15,7.0,1,middle,130
+690351,2014-02-12,Sri Lanka,Bangladesh,Zahur Ahmed Chowdhury Stadium,87,4,10,1,20,5,25,8.7,0,middle,168
+690353,2014-02-14,Bangladesh,Sri Lanka,Zahur Ahmed Chowdhury Stadium,59,5,6,2,32,0,14,5.9,1,middle,120
+636536,2014-03-09,West Indies,England,"Kensington Oval, Bridgetown",78,1,10,3,29,3,15,7.8,1,middle,170
+636537,2014-03-11,England,West Indies,"Kensington Oval, Bridgetown",61,3,4,1,24,4,27,6.1,1,middle,152
+636538,2014-03-13,England,West Indies,"Kensington Oval, Bridgetown",96,0,13,3,24,2,21,9.6,1,middle,165
+682899,2014-03-16,Nepal,Hong Kong,Zahur Ahmed Chowdhury Stadium,60,2,7,0,32,6,12,6.0,0,middle,149
+682901,2014-03-17,Zimbabwe,Ireland,Sylhet Stadium,85,3,9,2,19,4,19,8.5,0,middle,163
+682909,2014-03-19,Netherlands,Zimbabwe,Sylhet Stadium,62,4,8,0,28,6,14,6.2,1,middle,140
+682919,2014-03-21,Ireland,Netherlands,Sylhet Stadium,71,2,7,2,26,2,15,7.1,0,middle,189
+682921,2014-03-21,Pakistan,India,Shere Bangla National Stadium,50,3,5,0,31,1,10,5.0,0,middle,130
+682917,2014-03-21,United Arab Emirates,Zimbabwe,Sylhet Stadium,66,3,9,1,28,3,28,6.6,0,middle,116
+682923,2014-03-22,Sri Lanka,South Africa,Zahur Ahmed Chowdhury Stadium,84,3,7,3,21,8,27,8.4,1,middle,165
+682929,2014-03-23,West Indies,India,Shere Bangla National Stadium,46,1,3,2,37,5,13,4.6,0,middle,129
+682927,2014-03-23,Pakistan,Australia,Shere Bangla National Stadium,83,2,10,1,24,7,41,8.3,0,middle,191
+682931,2014-03-24,South Africa,New Zealand,Zahur Ahmed Chowdhury Stadium,61,3,5,0,23,0,18,6.1,0,middle,170
+682933,2014-03-24,Netherlands,Sri Lanka,Zahur Ahmed Chowdhury Stadium,39,8,3,0,37,6,14,3.9,0,middle,39
+682935,2014-03-25,West Indies,Bangladesh,Shere Bangla National Stadium,74,0,8,2,28,6,30,7.4,0,middle,171
+682939,2014-03-27,Sri Lanka,England,Zahur Ahmed Chowdhury Stadium,70,1,6,3,28,1,22,7.0,0,middle,189
+682937,2014-03-27,South Africa,Netherlands,Zahur Ahmed Chowdhury Stadium,92,3,11,2,20,3,26,9.2,0,middle,145
+682941,2014-03-28,Australia,West Indies,Shere Bangla National Stadium,88,4,10,4,25,3,38,8.8,1,middle,178
+682945,2014-03-29,Netherlands,New Zealand,Zahur Ahmed Chowdhury Stadium,62,2,5,1,30,11,22,6.2,0,middle,151
+682951,2014-03-30,India,Australia,Shere Bangla National Stadium,59,3,5,1,28,2,8,5.9,0,middle,159
+682955,2014-03-31,Sri Lanka,New Zealand,Zahur Ahmed Chowdhury Stadium,55,3,6,1,31,4,13,5.5,0,middle,119
+682957,2014-04-01,Bangladesh,Australia,Shere Bangla National Stadium,68,2,6,2,29,8,25,6.8,1,middle,153
+667887,2014-05-20,Sri Lanka,England,Kennington Oval,79,3,12,1,25,1,26,7.9,0,middle,183
+730285,2014-07-06,West Indies,New Zealand,"Windsor Park, Roseau",73,1,7,3,27,1,29,7.3,0,middle,165
+727917,2014-10-05,Pakistan,Australia,Dubai International Cricket Stadium,46,6,2,0,37,18,13,4.6,1,middle,96
+754717,2014-11-05,Australia,South Africa,Adelaide Oval,67,3,5,1,24,5,20,6.7,1,middle,144
+754719,2014-11-07,South Africa,Australia,Melbourne Cricket Ground,51,3,7,0,32,1,7,5.1,1,middle,101
+754721,2014-11-09,South Africa,Australia,Stadium Australia,84,1,7,2,16,1,25,8.4,0,middle,145
+802327,2014-11-24,Nepal,Hong Kong,P Sara Oval,22,7,0,0,43,6,4,2.2,0,middle,72
+742617,2014-12-04,New Zealand,Pakistan,Dubai International Cricket Stadium,61,4,4,2,28,3,22,6.1,0,middle,135
+754039,2014-12-05,New Zealand,Pakistan,Dubai International Cricket Stadium,58,3,6,1,30,2,9,5.8,0,middle,144
+722335,2015-01-09,South Africa,West Indies,Newlands,79,3,8,3,27,3,40,7.9,1,middle,165
+858491,2015-04-24,Pakistan,Bangladesh,Shere Bangla National Stadium,53,1,6,1,34,5,18,5.3,1,middle,141
+868723,2015-05-22,Zimbabwe,Pakistan,Gaddafi Stadium,83,3,12,1,22,3,25,8.3,1,middle,172
+868725,2015-05-24,Zimbabwe,Pakistan,Gaddafi Stadium,83,1,8,2,22,4,24,8.3,1,middle,175
+889463,2015-06-20,Ireland,Scotland,"Bready Cricket Club, Magheramason",71,3,6,2,27,4,29,7.1,0,middle,166
+743953,2015-06-23,England,New Zealand,Old Trafford,85,3,6,4,18,3,18,8.5,1,middle,191
+883343,2015-07-01,Netherlands,Nepal,VRA Ground,69,1,7,1,24,7,19,6.9,0,middle,172
+883345,2015-07-02,Netherlands,Nepal,Hazelaarweg,63,2,4,1,23,1,19,6.3,1,middle,149
+817203,2015-07-05,South Africa,Bangladesh,Shere Bangla National Stadium,70,2,7,1,20,1,25,7.0,1,middle,148
+817205,2015-07-07,South Africa,Bangladesh,Shere Bangla National Stadium,95,0,10,2,20,12,30,9.5,1,middle,169
+875491,2015-07-13,Nepal,Ireland,"Civil Service Cricket Club, Stormont",44,5,4,0,33,4,10,4.4,0,middle,53
+875501,2015-07-15,Ireland,Papua New Guinea,"Civil Service Cricket Club, Stormont",45,4,5,0,38,1,13,4.5,1,middle,123
+875507,2015-07-15,Nepal,Hong Kong,"Civil Service Cricket Club, Stormont",31,5,3,0,42,3,13,3.1,0,middle,109
+885969,2015-07-17,India,Zimbabwe,Harare Sports Club,82,2,7,1,22,10,18,8.2,1,middle,178
+875513,2015-07-17,Nepal,Papua New Guinea,"The Village, Malahide",56,4,7,0,32,4,8,5.6,0,middle,93
+875521,2015-07-17,Hong Kong,Ireland,"The Village, Malahide",52,1,4,2,34,4,10,5.2,0,middle,129
+885971,2015-07-19,Zimbabwe,India,Harare Sports Club,76,2,6,1,22,9,21,7.6,1,middle,145
+875549,2015-07-25,Hong Kong,Scotland,"The Village, Malahide",56,4,4,2,36,4,11,5.6,0,middle,116
+860281,2015-08-01,Sri Lanka,Pakistan,R Premadasa Stadium,65,4,8,0,26,3,11,6.5,1,middle,172
+848839,2015-08-14,New Zealand,South Africa,Kingsmead,86,1,12,1,21,0,23,8.6,0,middle,151
+848841,2015-08-16,New Zealand,South Africa,SuperSport Park,86,2,10,3,25,2,21,8.6,1,middle,177
+919603,2015-09-27,Pakistan,Zimbabwe,Harare Sports Club,67,3,6,1,27,2,25,6.7,1,middle,136
+919605,2015-09-29,Pakistan,Zimbabwe,Harare Sports Club,63,2,9,0,31,1,23,6.3,1,middle,136
+903587,2015-10-02,India,South Africa,Himachal Pradesh Cricket Association Stadium,86,1,10,2,20,6,35,8.6,0,middle,199
+903589,2015-10-05,India,South Africa,Barabati Stadium,58,4,6,0,28,6,17,5.8,0,middle,92
+915783,2015-11-09,Sri Lanka,West Indies,Pallekele International Cricket Stadium,92,1,14,1,19,2,24,9.2,0,middle,215
+931396,2015-11-13,Zimbabwe,Bangladesh,Shere Bangla National Stadium,56,4,4,2,32,6,26,5.6,0,middle,131
+931398,2015-11-15,Bangladesh,Zimbabwe,Shere Bangla National Stadium,69,3,5,2,29,6,22,6.9,1,middle,135
+930573,2015-11-22,Oman,United Arab Emirates,Sheikh Zayed Stadium,64,1,9,0,30,5,24,6.4,0,middle,133
+930577,2015-11-25,Oman,Hong Kong,Sheikh Zayed Stadium,47,3,4,1,35,0,10,4.7,0,middle,131
+914217,2016-01-07,New Zealand,Sri Lanka,Bay Oval,97,0,9,5,18,0,30,9.7,0,middle,182
+914219,2016-01-10,Sri Lanka,New Zealand,Eden Park,64,4,6,2,28,2,25,6.4,0,middle,142
+914221,2016-01-15,Pakistan,New Zealand,Eden Park,77,2,9,3,30,2,23,7.7,0,late,171
+958417,2016-01-17,Bangladesh,Zimbabwe,Sheikh Abu Naser Stadium,76,2,7,4,28,3,25,7.6,1,late,167
+958419,2016-01-20,Zimbabwe,Bangladesh,Sheikh Abu Naser Stadium,87,2,12,3,25,1,15,8.7,1,late,187
+958421,2016-01-22,Zimbabwe,Bangladesh,Sheikh Abu Naser Stadium,84,1,9,3,25,2,15,8.4,1,late,180
+895819,2016-01-29,India,Australia,Melbourne Cricket Ground,86,0,7,3,20,8,24,8.6,0,late,184
+895821,2016-01-31,Australia,India,Sydney Cricket Ground,80,3,9,1,24,3,17,8.0,1,late,197
+954737,2016-02-09,Papua New Guinea,Ireland,Tony Ireland Stadium,55,3,2,1,21,5,23,5.5,1,late,116
+963697,2016-02-09,India,Sri Lanka,Maharashtra Cricket Association Stadium,54,6,2,3,37,7,11,5.4,0,late,101
+954741,2016-02-14,Ireland,United Arab Emirates,Sheikh Zayed Stadium,46,4,4,0,34,5,17,4.6,0,late,134
+963701,2016-02-14,Sri Lanka,India,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,54,6,6,2,39,5,21,5.4,0,late,82
+954743,2016-02-16,United Arab Emirates,Ireland,Sheikh Zayed Stadium,61,3,4,3,32,1,12,6.1,1,late,133
+966735,2016-02-19,Oman,Hong Kong,Khan Shaheb Osman Ali Stadium,75,1,7,2,21,2,27,7.5,1,late,180
+800479,2016-02-19,England,South Africa,Newlands,74,4,9,2,27,3,21,7.4,0,late,134
+966739,2016-02-21,Hong Kong,United Arab Emirates,Khan Shaheb Osman Ali Stadium,75,2,9,1,23,4,32,7.5,1,late,146
+800481,2016-02-21,England,South Africa,New Wanderers Stadium,74,3,5,3,24,4,17,7.4,0,late,171
+966743,2016-02-22,United Arab Emirates,Oman,Shere Bangla National Stadium,77,1,9,1,26,9,26,7.7,0,late,172
+966745,2016-02-24,India,Bangladesh,Shere Bangla National Stadium,52,3,4,0,28,4,13,5.2,0,late,166
+966747,2016-02-25,Sri Lanka,United Arab Emirates,Shere Bangla National Stadium,72,1,11,1,27,0,21,7.2,0,late,129
+966749,2016-02-26,Bangladesh,United Arab Emirates,Shere Bangla National Stadium,74,2,5,3,23,4,21,7.4,0,late,133
+966753,2016-02-28,Bangladesh,Sri Lanka,Shere Bangla National Stadium,57,3,7,1,30,0,13,5.7,1,late,147
+966757,2016-03-01,Sri Lanka,India,Shere Bangla National Stadium,47,3,5,0,33,5,15,4.7,0,late,138
+966759,2016-03-02,Pakistan,Bangladesh,Shere Bangla National Stadium,34,4,4,1,43,0,9,3.4,1,late,129
+966761,2016-03-03,United Arab Emirates,India,Shere Bangla National Stadium,32,3,3,0,44,5,7,3.2,1,late,81
+966763,2016-03-04,Sri Lanka,Pakistan,Shere Bangla National Stadium,66,0,9,1,29,1,17,6.6,0,late,150
+951305,2016-03-08,Zimbabwe,Hong Kong,"Vidarbha Cricket Association Stadium, Jamtha",77,4,11,1,25,1,20,7.7,0,late,158
+951309,2016-03-09,Bangladesh,Netherlands,Himachal Pradesh Cricket Association Stadium,70,2,5,2,22,4,29,7.0,0,late,153
+884351,2016-03-09,South Africa,Australia,Newlands,87,2,9,3,23,2,16,8.7,1,late,178
+951311,2016-03-09,Ireland,Oman,Himachal Pradesh Cricket Association Stadium,73,1,11,1,32,5,19,7.3,1,late,154
+951313,2016-03-10,Zimbabwe,Scotland,"Vidarbha Cricket Association Stadium, Jamtha",62,3,7,1,27,2,23,6.2,1,late,147
+951331,2016-03-16,England,West Indies,Wankhede Stadium,81,1,8,1,23,10,23,8.1,0,late,182
+951337,2016-03-18,New Zealand,Australia,Himachal Pradesh Cricket Association Stadium,75,2,6,4,24,1,14,7.5,1,late,142
+951339,2016-03-18,South Africa,England,Wankhede Stadium,125,2,14,8,18,0,29,12.5,0,late,229
+951345,2016-03-20,Sri Lanka,West Indies,M Chinnaswamy Stadium,54,5,4,2,31,6,11,5.4,0,late,122
+951347,2016-03-21,Bangladesh,Australia,M Chinnaswamy Stadium,64,3,5,2,26,7,19,6.4,0,late,156
+951349,2016-03-22,New Zealand,Pakistan,"Punjab Cricket Association IS Bindra Stadium, Mohali",81,2,7,3,23,6,21,8.1,1,late,180
+951353,2016-03-23,India,Bangladesh,M Chinnaswamy Stadium,59,2,3,2,24,2,14,5.9,0,late,146
+951357,2016-03-25,South Africa,West Indies,"Vidarbha Cricket Association Stadium, Jamtha",57,5,3,2,32,2,13,5.7,0,late,122
+951359,2016-03-26,New Zealand,Bangladesh,Eden Gardens,59,2,6,1,29,0,15,5.9,1,late,145
+951361,2016-03-26,England,Sri Lanka,Feroz Shah Kotla,65,1,7,2,28,3,18,6.5,0,late,171
+951363,2016-03-27,Australia,India,"Punjab Cricket Association IS Bindra Stadium, Mohali",81,3,8,2,25,10,17,8.1,1,late,160
+951367,2016-03-28,Sri Lanka,South Africa,Feroz Shah Kotla,77,3,8,2,24,8,23,7.7,0,late,120
+951369,2016-03-30,New Zealand,England,Feroz Shah Kotla,89,1,12,2,22,7,34,8.9,0,late,153
+1007655,2016-06-18,Zimbabwe,India,Harare Sports Club,72,3,7,3,26,1,22,7.2,0,late,170
+1007659,2016-06-22,India,Zimbabwe,Harare Sports Club,53,3,5,1,31,1,19,5.3,0,late,138
+913633,2016-07-05,Sri Lanka,England,The Rose Bowl,79,3,6,1,18,7,20,7.9,1,late,140
+1041617,2016-08-28,West Indies,India,Central Broward Regional Park Stadium Turf Ground,76,3,9,2,27,2,21,7.6,0,late,143
+995467,2016-09-06,Australia,Sri Lanka,Pallekele International Cricket Stadium,110,1,12,4,17,7,29,11.0,0,late,263
+913663,2016-09-07,England,Pakistan,Old Trafford,77,3,9,1,21,3,20,7.7,1,late,135
+995469,2016-09-09,Sri Lanka,Australia,R Premadasa Stadium,64,4,7,0,25,2,13,6.4,1,late,128
+1050217,2016-09-23,West Indies,Pakistan,Dubai International Cricket Stadium,46,5,4,0,28,2,16,4.6,0,late,115
+1050219,2016-09-24,Pakistan,West Indies,Dubai International Cricket Stadium,73,2,5,1,19,12,28,7.3,0,late,160
+1019979,2017-01-03,Bangladesh,New Zealand,McLean Park,65,4,3,2,28,7,27,6.5,1,late,141
+1019981,2017-01-06,New Zealand,Bangladesh,Bay Oval,87,3,7,4,22,3,32,8.7,0,late,195
+1074957,2017-01-14,Scotland,Hong Kong,Sheikh Zayed Stadium,75,2,6,1,23,8,15,7.5,1,late,189
+1074961,2017-01-16,Hong Kong,Oman,Sheikh Zayed Stadium,49,6,6,0,33,1,8,4.9,0,late,87
+1074966,2017-01-18,Hong Kong,Netherlands,Dubai International Cricket Stadium,89,2,9,2,21,7,17,8.9,1,late,183
+1074970,2017-01-20,Ireland,Scotland,Dubai International Cricket Stadium,102,2,12,3,17,4,18,10.2,0,late,211
+936155,2017-01-22,South Africa,Sri Lanka,New Wanderers Stadium,68,4,6,2,25,3,22,6.8,1,late,113
+936157,2017-01-25,South Africa,Sri Lanka,Newlands,79,1,8,0,13,2,24,7.9,1,late,169
+1034825,2017-01-26,India,England,Green Park,75,2,9,0,21,6,20,7.5,0,late,147
+1034827,2017-01-29,India,England,"Vidarbha Cricket Association Stadium, Jamtha",67,2,4,2,24,2,13,6.7,0,late,144
+1001349,2017-02-17,Australia,Sri Lanka,Melbourne Cricket Ground,75,0,6,1,20,2,22,7.5,0,late,168
+1020029,2017-02-17,South Africa,New Zealand,Eden Park,98,1,10,4,21,7,37,9.8,0,late,185
+1001353,2017-02-22,Australia,Sri Lanka,Adelaide Oval,93,1,8,4,20,5,27,9.3,0,late,187
+1077947,2017-03-26,West Indies,Pakistan,"Kensington Oval, Bridgetown",44,5,2,2,35,4,7,4.4,0,late,111
+1077948,2017-03-30,Pakistan,West Indies,"Queen's Park Oval, Port of Spain",49,3,5,0,29,0,12,4.9,0,late,132
+1085495,2017-04-01,Pakistan,West Indies,"Queen's Park Oval, Port of Spain",76,2,8,2,23,1,27,7.6,1,late,137
+1083449,2017-04-04,Bangladesh,Sri Lanka,R Premadasa Stadium,76,4,6,1,26,13,11,7.6,1,late,155
+1089202,2017-04-12,Papua New Guinea,United Arab Emirates,Sheikh Zayed Stadium,41,4,3,0,34,4,18,4.1,0,late,102
+1089243,2017-04-14,Papua New Guinea,United Arab Emirates,Sheikh Zayed Stadium,63,1,7,0,25,2,15,6.3,1,late,128
+1031431,2017-06-21,South Africa,England,The Rose Bowl,62,3,5,1,25,1,15,6.2,1,late,142
+1098211,2017-07-09,India,West Indies,"Sabina Park, Kingston",93,2,15,1,21,5,22,9.3,0,late,190
+1109610,2017-09-06,Sri Lanka,India,"R.Premadasa Stadium, Khettarama",90,3,10,5,29,4,25,9.0,0,late,170
+1117821,2017-09-12,Pakistan,ICC World XI,Gaddafi Stadium,85,1,12,0,17,1,23,8.5,0,late,197
+1031665,2017-09-16,West Indies,England,Riverside Ground,106,1,10,7,23,5,26,10.6,0,late,176
+1120292,2017-10-27,Sri Lanka,Pakistan,Sheikh Zayed Stadium,61,1,5,1,24,1,16,6.1,0,late,124
+1075508,2017-10-29,South Africa,Bangladesh,Senwes Park,78,3,8,2,20,0,29,7.8,0,late,224
+1120093,2017-11-01,India,New Zealand,Arun Jaitley Stadium,80,0,8,1,21,8,27,8.0,0,late,202
+1120094,2017-11-04,New Zealand,India,Saurashtra Cricket Association Stadium,83,0,6,5,25,3,31,8.3,1,late,196
+1122730,2017-12-22,India,Sri Lanka,Holkar Cricket Stadium,117,0,13,7,18,0,46,11.7,0,late,260
+1122731,2017-12-24,Sri Lanka,India,Wankhede Stadium,67,4,9,0,27,5,22,6.7,0,late,135
+1115798,2017-12-29,New Zealand,West Indies,Saxton Oval,81,1,7,3,18,2,35,8.1,0,late,187
+1115800,2018-01-03,New Zealand,West Indies,Bay Oval,118,0,8,6,11,7,45,11.8,1,late,243
+1115807,2018-01-22,Pakistan,New Zealand,Westpac Stadium,39,6,3,0,37,1,8,3.9,0,late,105
+1115808,2018-01-25,Pakistan,New Zealand,Eden Park,94,1,11,4,23,0,33,9.4,1,late,201
+1115809,2018-01-28,Pakistan,New Zealand,Bay Oval,72,2,8,1,27,2,20,7.2,1,late,181
+1072317,2018-02-07,England,Australia,Bellerive Oval,96,3,11,3,20,3,31,9.6,0,late,155
+1072318,2018-02-10,England,Australia,Melbourne Cricket Ground,67,3,6,0,23,3,18,6.7,0,late,137
+1072319,2018-02-13,New Zealand,England,Westpac Stadium,83,1,10,1,15,4,27,8.3,0,late,196
+1072320,2018-02-16,New Zealand,Australia,Eden Park,114,0,10,7,18,5,38,11.4,1,late,243
+1130747,2018-02-18,Sri Lanka,Bangladesh,Sylhet International Cricket Stadium,91,0,7,4,18,5,18,9.1,0,late,210
+1072321,2018-02-18,England,New Zealand,Seddon Park,85,2,5,6,24,2,28,8.5,0,late,194
+1122286,2018-02-21,India,South Africa,SuperSport Park,85,3,9,4,28,1,32,8.5,0,late,188
+1122287,2018-02-24,India,South Africa,Newlands,81,2,7,1,16,3,19,8.1,0,late,172
+1133818,2018-03-08,Bangladesh,India,"R.Premadasa Stadium, Khettarama",69,3,7,2,28,2,18,6.9,0,late,139
+1133821,2018-03-14,India,Bangladesh,"R.Premadasa Stadium, Khettarama",71,1,7,2,24,2,17,7.1,0,late,176
+1133822,2018-03-16,Sri Lanka,Bangladesh,"R.Premadasa Stadium, Khettarama",53,5,5,0,29,7,16,5.3,0,late,159
+1133823,2018-03-18,Bangladesh,India,"R.Premadasa Stadium, Khettarama",68,3,4,2,20,4,23,6.8,0,late,166
+1140069,2018-04-01,Pakistan,West Indies,National Stadium,94,2,12,2,20,5,29,9.4,0,late,203
+1140071,2018-04-03,West Indies,Pakistan,National Stadium,64,1,6,3,30,2,22,6.4,1,late,153
+1141232,2018-05-31,West Indies,ICC World XI,Lord's,87,1,7,5,24,4,22,8.7,0,late,199
+1127300,2018-06-12,Pakistan,Scotland,"Grange Cricket Club, Raeburn Place",82,2,9,1,18,6,26,8.2,1,late,204
+1142501,2018-06-12,Netherlands,Ireland,Hazelaarweg,67,4,7,1,25,4,14,6.7,0,late,144
+1127301,2018-06-13,Pakistan,Scotland,"Grange Cricket Club, Raeburn Place",76,2,8,2,26,3,17,7.6,1,late,166
+1142502,2018-06-13,Ireland,Netherlands,Hazelaarweg,84,3,11,1,25,3,19,8.4,1,late,158
+1142504,2018-06-17,Scotland,Ireland,Sportpark Het Schootsveld,106,1,13,2,13,5,27,10.6,1,late,185
+1142505,2018-06-19,Netherlands,Scotland,VRA Ground,86,2,11,1,19,9,16,8.6,1,late,160
+1142506,2018-06-20,Scotland,Netherlands,VRA Ground,109,1,11,4,15,2,27,10.9,1,late,221
+1140992,2018-06-27,India,Ireland,"The Village, Malahide",94,0,7,5,19,5,29,9.4,0,late,208
+1119542,2018-06-27,England,Australia,Edgbaston,116,2,12,7,19,1,33,11.6,0,late,221
+1140993,2018-06-29,India,Ireland,"The Village, Malahide",101,1,7,5,13,6,38,10.1,0,late,213
+1142913,2018-07-01,Pakistan,Zimbabwe,Harare Sports Club,78,3,5,3,27,7,29,7.8,0,late,182
+1142914,2018-07-02,Pakistan,Australia,Harare Sports Club,50,5,4,1,31,2,24,5.0,0,late,116
+1142915,2018-07-03,Australia,Zimbabwe,Harare Sports Club,106,0,11,4,16,6,27,10.6,0,late,229
+1142917,2018-07-05,Pakistan,Australia,Harare Sports Club,81,2,10,2,27,4,23,8.1,0,late,194
+1142918,2018-07-06,Zimbabwe,Australia,Harare Sports Club,65,3,4,2,26,5,16,6.5,1,late,151
+1119545,2018-07-08,England,India,County Ground,111,2,11,8,23,2,29,11.1,0,late,198
+1146724,2018-08-04,Bangladesh,West Indies,Central Broward Regional Park Stadium Turf Ground,67,3,7,2,27,2,24,6.7,0,late,171
+1142589,2018-08-14,South Africa,Sri Lanka,"R.Premadasa Stadium, Khettarama",69,4,8,2,26,2,15,6.9,1,late,98
+1144149,2018-10-09,South Africa,Zimbabwe,Buffalo Park,82,3,8,3,27,4,23,8.2,1,late,160
+1162727,2018-10-22,United Arab Emirates,Australia,Tolerance Oval,37,3,2,1,39,1,14,3.7,1,late,117
+1157372,2018-10-24,Pakistan,Australia,Sheikh Zayed Stadium,77,1,7,1,16,4,28,7.7,0,late,155
+1157373,2018-10-26,Pakistan,Australia,Dubai International Cricket Stadium,69,1,6,1,20,6,18,6.9,1,late,147
+1140384,2018-10-27,England,Sri Lanka,"R.Premadasa Stadium, Khettarama",89,3,10,4,24,2,27,8.9,0,late,187
+1157374,2018-10-28,Pakistan,Australia,Dubai International Cricket Stadium,74,0,7,3,27,3,13,7.4,1,late,150
+1157375,2018-10-31,Pakistan,New Zealand,Sheikh Zayed Stadium,61,2,6,2,30,2,22,6.1,1,late,148
+1157376,2018-11-02,New Zealand,Pakistan,Dubai International Cricket Stadium,68,3,4,2,23,3,12,6.8,1,late,153
+1157759,2018-11-04,West Indies,India,Eden Gardens,49,4,5,1,35,3,15,4.9,0,late,109
+1157760,2018-11-06,India,West Indies,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,83,0,5,3,18,6,26,8.3,0,late,195
+1157761,2018-11-11,West Indies,India,"MA Chidambaram Stadium, Chepauk",67,2,7,2,31,6,11,6.7,1,late,181
+1144992,2018-11-25,Australia,India,Sydney Cricket Ground,76,3,10,0,22,8,24,7.6,1,late,164
+1153317,2018-12-17,Bangladesh,West Indies,Sylhet International Cricket Stadium,73,4,10,0,24,6,15,7.3,1,late,129
+1153319,2018-12-22,West Indies,Bangladesh,"Shere Bangla National Stadium, Mirpur",123,4,9,9,22,4,25,12.3,0,late,190

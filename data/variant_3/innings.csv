@@ -1,0 +1,401 @@
+match_id,date,batting_team,bowling_team,venue,runs_10,wkts_10,fours_10,sixes_10,dots_10,extras_10,runs_last3,crr_10,won_toss,period,final_total
+1153843,2019-01-11,New Zealand,Sri Lanka,Eden Park,55,5,4,1,28,3,19,5.5,0,early,179
+1144161,2019-02-01,South Africa,Pakistan,Newlands,88,1,8,2,16,4,26,8.8,0,early,192
+1170458,2019-02-01,United Arab Emirates,Nepal,ICC Academy,52,4,4,1,32,4,15,5.2,1,early,107
+1144162,2019-02-03,South Africa,Pakistan,The Wanderers Stadium,61,1,6,2,30,1,17,6.1,0,early,188
+1144163,2019-02-06,Pakistan,South Africa,SuperSport Park,83,2,11,1,22,6,27,8.3,0,early,168
+1153698,2019-02-10,New Zealand,India,Seddon Park,96,1,6,6,17,1,17,9.6,0,early,212
+1172506,2019-02-13,Ireland,Oman,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),77,1,12,1,29,1,25,7.7,0,early,159
+1172505,2019-02-13,Scotland,Netherlands,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),63,4,7,2,31,3,19,6.3,0,early,153
+1172507,2019-02-15,Oman,Netherlands,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),46,2,5,0,31,1,13,4.6,0,early,166
+1172508,2019-02-15,Ireland,Scotland,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),98,0,9,5,15,2,34,9.8,0,early,180
+1172510,2019-02-17,Oman,Scotland,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),42,5,2,1,35,5,19,4.2,0,early,111
+1172509,2019-02-17,Netherlands,Ireland,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),119,1,15,3,20,13,23,11.9,0,early,182
+1168247,2019-02-24,India,Australia,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,80,3,9,1,17,2,21,8.0,0,early,126
+1158072,2019-03-08,England,West Indies,"Warner Park, St Kitts",64,4,5,1,20,2,20,6.4,0,early,182
+1158073,2019-03-10,West Indies,England,"Warner Park, St Kitts",48,6,4,1,31,2,14,4.8,1,early,71
+1144172,2019-03-19,Sri Lanka,South Africa,Newlands,65,3,3,4,25,1,18,6.5,0,early,134
+1176793,2019-03-22,Vanuatu,Papua New Guinea,Amini Park,61,1,6,1,28,1,17,6.1,1,early,124
+1176792,2019-03-22,Papua New Guinea,Philippines,Amini Park,94,2,7,3,18,5,25,9.4,0,early,216
+1176795,2019-03-23,Papua New Guinea,Philippines,Amini Park,99,1,6,4,21,6,34,9.9,1,early,205
+1176794,2019-03-23,Vanuatu,Philippines,Amini Park,53,2,2,0,32,10,14,5.3,1,early,156
+1152840,2019-05-05,Pakistan,England,Sophia Gardens,81,2,8,2,21,2,39,8.1,1,early,173
+1184258,2019-05-20,Ghana,Namibia,Kyambogo Cricket Oval,42,3,4,1,37,0,3,4.2,0,early,91
+1184260,2019-05-20,Uganda,Botswana,Lugogo Cricket Oval,73,2,5,2,25,7,28,7.3,0,early,142
+1184263,2019-05-21,Nigeria,Botswana,Lugogo Cricket Oval,66,1,5,3,27,4,27,6.6,1,early,119
+1184262,2019-05-21,Namibia,Uganda,Kyambogo Cricket Oval,68,4,11,0,28,2,22,6.8,1,early,167
+1184261,2019-05-21,Kenya,Ghana,Kyambogo Cricket Oval,51,2,3,1,29,2,15,5.1,0,early,141
+1184902,2019-05-22,Kenya,Uganda,Lugogo Cricket Oval,43,2,2,0,33,7,12,4.3,1,early,145
+1184900,2019-05-22,Nigeria,Ghana,Kyambogo Cricket Oval,41,2,3,0,37,6,12,4.1,0,early,135
+1184266,2019-05-23,Ghana,Uganda,Kyambogo Cricket Oval,59,4,5,1,32,3,20,5.9,1,early,113
+1178996,2019-05-25,Germany,Italy,Sportpark Maarschalkerweerd,42,2,0,0,29,3,9,4.2,0,early,130
+1185185,2019-06-16,Italy,Guernsey,College Field,76,2,6,4,28,5,17,7.6,0,early,121
+1185184,2019-06-16,Jersey,Denmark,King George V Sports Ground,77,3,10,1,27,3,31,7.7,0,early,131
+1185186,2019-06-16,Jersey,Norway,King George V Sports Ground,74,2,6,2,29,13,18,7.4,1,early,160
+1185182,2019-06-17,Denmark,Norway,King George V Sports Ground,66,1,4,2,21,3,21,6.6,1,early,141
+1185192,2019-06-19,Jersey,Italy,College Field,65,3,9,0,26,2,16,6.5,0,early,149
+1185193,2019-06-19,Denmark,Germany,King George V Sports Ground,50,3,2,1,31,4,17,5.0,0,early,109
+1189743,2019-06-20,Guernsey,Denmark,King George V Sports Ground,50,3,3,0,26,3,16,5.0,0,early,118
+1185188,2019-06-20,Norway,Germany,College Field,55,4,7,0,31,3,24,5.5,0,early,99
+1189744,2019-06-20,Denmark,Italy,King George V Sports Ground,79,3,5,1,19,4,27,7.9,1,early,158
+1185190,2019-06-20,Jersey,Germany,College Field,54,5,4,0,27,4,11,5.4,0,early,134
+1188379,2019-06-23,Netherlands,Zimbabwe,Hazelaarweg,96,4,9,3,19,2,18,9.6,0,early,199
+1188380,2019-06-25,Netherlands,Zimbabwe,Hazelaarweg,82,3,10,2,22,1,23,8.2,1,early,152
+1186490,2019-06-26,Thailand,Maldives,Kinrara Academy Oval,65,2,6,2,30,3,16,6.5,1,early,130
+1186491,2019-06-27,Thailand,Malaysia,Kinrara Academy Oval,63,5,5,0,24,10,17,6.3,1,early,127
+1192224,2019-07-14,Nepal,Malaysia,Kinrara Academy Oval,70,3,6,4,31,2,22,7.0,1,early,173
+1190767,2019-07-22,Singapore,Qatar,Indian Association Ground,83,1,7,3,25,9,31,8.3,1,early,186
+1190769,2019-07-23,Nepal,Qatar,Indian Association Ground,67,2,7,2,27,2,15,6.7,1,early,122
+1190773,2019-07-26,Malaysia,Singapore,Indian Association Ground,46,4,3,1,31,3,16,4.6,1,early,92
+1190775,2019-07-27,Malaysia,Qatar,Indian Association Ground,83,2,11,2,23,2,21,8.3,1,early,144
+1190774,2019-07-27,Kuwait,Nepal,Indian Association Ground,71,5,10,1,27,0,16,7.1,0,early,141
+1190776,2019-07-28,Singapore,Nepal,Indian Association Ground,96,1,11,4,21,3,39,9.6,1,early,191
+1188621,2019-08-03,West Indies,India,Central Broward Regional Park Stadium Turf Ground,45,5,3,2,43,7,11,4.5,0,early,95
+1188623,2019-08-06,West Indies,India,"Providence Stadium, Guyana",58,3,2,4,35,5,28,5.8,0,early,146
+1191008,2019-08-08,Netherlands,United Arab Emirates,Sportpark Westvliet,73,2,9,0,24,4,16,7.3,1,early,150
+1197397,2019-08-18,Canada,Cayman Islands,"White Hill Field, Sandys Parish",75,2,8,2,28,4,29,7.5,1,early,196
+1197396,2019-08-18,Bermuda,United States of America,"White Hill Field, Sandys Parish",68,3,10,1,32,3,25,6.8,1,early,141
+1197508,2019-08-20,Namibia,Botswana,United Cricket Club Ground,110,1,10,6,19,3,40,11.0,0,early,240
+1197400,2019-08-21,Cayman Islands,Bermuda,"White Hill Field, Sandys Parish",42,1,2,1,36,7,8,4.2,1,early,116
+1197401,2019-08-21,United States of America,Canada,"White Hill Field, Sandys Parish",77,2,4,5,28,6,16,7.7,1,early,144
+1197509,2019-08-22,Namibia,Botswana,United Cricket Club Ground,79,3,6,2,25,8,11,7.9,1,early,174
+1197403,2019-08-22,United States of America,Bermuda,Bermuda National Stadium,59,4,4,0,26,6,16,5.9,0,early,141
+1197510,2019-08-23,Botswana,Namibia,United Cricket Club Ground,46,4,6,0,36,2,11,4.6,1,early,85
+1197406,2019-08-25,Canada,United States of America,"White Hill Field, Sandys Parish",75,3,9,4,33,1,26,7.5,0,early,173
+1197407,2019-08-25,Cayman Islands,Bermuda,"White Hill Field, Sandys Parish",50,2,4,1,30,1,14,5.0,1,early,114
+1192876,2019-09-03,Sri Lanka,New Zealand,Pallekele International Cricket Stadium,69,2,4,3,24,2,27,6.9,1,early,161
+1192877,2019-09-06,Sri Lanka,New Zealand,Pallekele International Cricket Stadium,56,3,5,0,30,7,15,5.6,1,early,125
+1200425,2019-09-16,Scotland,Netherlands,"The Village, Malahide",116,0,10,8,18,4,38,11.6,0,early,252
+1187006,2019-09-22,India,South Africa,M.Chinnaswamy Stadium,76,3,7,2,25,12,14,7.6,1,early,134
+1201680,2019-09-27,Nepal,Zimbabwe,Indian Association Ground,55,3,9,0,34,2,22,5.5,1,early,132
+1201681,2019-09-28,Singapore,Nepal,Indian Association Ground,74,2,7,3,27,3,19,7.4,1,early,151
+1202007,2019-09-29,Vanuatu,Malaysia,Kinrara Academy Oval,70,1,6,2,26,4,17,7.0,1,early,151
+1202008,2019-10-01,Vanuatu,Malaysia,Kinrara Academy Oval,88,2,9,5,25,1,15,8.8,1,early,188
+1201683,2019-10-01,Zimbabwe,Nepal,Indian Association Ground,72,3,5,3,30,11,25,7.2,0,early,160
+1201685,2019-10-03,Singapore,Zimbabwe,Indian Association Ground,111,1,10,6,18,2,37,11.1,0,early,167
+1202010,2019-10-03,Malaysia,Vanuatu,Kinrara Academy Oval,54,3,4,0,25,6,14,5.4,1,early,144
+1202011,2019-10-04,Malaysia,Vanuatu,Kinrara Academy Oval,101,1,7,4,17,7,32,10.1,1,early,206
+1197521,2019-10-05,Netherlands,Ireland,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),93,2,13,2,21,2,24,9.3,0,early,167
+1198489,2019-10-05,Sri Lanka,Pakistan,Gaddafi Stadium,84,1,9,1,21,11,16,8.4,0,early,165
+1197523,2019-10-06,Hong Kong,Nepal,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),63,3,7,1,33,6,16,6.3,0,early,125
+1197522,2019-10-06,Oman,Ireland,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),67,3,5,2,26,6,22,6.7,0,early,173
+1198490,2019-10-07,Sri Lanka,Pakistan,Gaddafi Stadium,80,2,8,2,22,6,21,8.0,1,early,182
+1197525,2019-10-07,Ireland,Hong Kong,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),87,1,11,2,20,0,20,8.7,1,early,208
+1197524,2019-10-07,Netherlands,Nepal,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),81,2,6,4,27,4,27,8.1,0,early,133
+1198491,2019-10-09,Sri Lanka,Pakistan,Gaddafi Stadium,72,4,6,1,23,6,20,7.2,1,early,147
+1197526,2019-10-09,Ireland,Nepal,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),87,1,11,3,25,4,28,8.7,1,early,145
+1197528,2019-10-10,Netherlands,Hong Kong,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),96,1,11,4,26,3,43,9.6,0,early,185
+1199501,2019-10-18,Netherlands,Kenya,ICC Academy,86,1,8,3,21,7,21,8.6,1,early,166
+1199499,2019-10-18,Singapore,Scotland,ICC Academy,77,3,2,4,26,13,20,7.7,0,early,168
+1199502,2019-10-18,United Arab Emirates,Oman,Sheikh Zayed Stadium,46,3,5,0,34,2,11,4.6,0,early,108
+1199500,2019-10-18,Hong Kong,Ireland,Sheikh Zayed Stadium,74,2,6,2,24,5,23,7.4,1,early,153
+1199505,2019-10-19,Netherlands,Namibia,ICC Academy,50,3,4,0,26,4,20,5.0,1,early,140
+1199507,2019-10-19,Ireland,United Arab Emirates,Sheikh Zayed Stadium,55,3,5,0,28,0,10,5.5,0,early,125
+1199503,2019-10-19,Bermuda,Papua New Guinea,ICC Academy,60,7,7,1,29,1,19,6.0,0,early,89
+1199508,2019-10-20,Papua New Guinea,Namibia,ICC Academy Ground No 2,100,0,9,4,17,5,40,10.0,1,early,197
+1199511,2019-10-20,Hong Kong,Oman,Sheikh Zayed Stadium,53,3,2,1,30,1,8,5.3,0,early,102
+1199510,2019-10-20,Bermuda,Singapore,ICC Academy Ground No 2,48,3,5,0,34,9,20,4.8,1,early,149
+1199515,2019-10-21,Kenya,Bermuda,ICC Academy,56,3,5,0,27,4,15,5.6,1,early,138
+1199513,2019-10-21,Hong Kong,United Arab Emirates,Sheikh Zayed Stadium,55,1,6,0,30,1,15,5.5,1,early,116
+1199514,2019-10-21,Ireland,Oman,Tolerance Oval,79,2,8,2,19,0,27,7.9,0,early,183
+1199517,2019-10-22,Namibia,Scotland,ICC Academy,60,3,4,1,25,2,13,6.0,1,early,159
+1199523,2019-10-23,Canada,Ireland,Sheikh Zayed Stadium,72,1,5,1,20,2,25,7.2,1,early,156
+1199521,2019-10-23,Nigeria,Oman,Tolerance Oval,38,4,3,0,38,3,9,3.8,1,early,71
+1199520,2019-10-23,Bermuda,Namibia,ICC Academy Ground No 2,42,6,5,0,35,2,10,4.2,0,early,106
+1199522,2019-10-23,Singapore,Kenya,ICC Academy Ground No 2,64,2,8,1,28,1,14,6.4,1,early,157
+1199525,2019-10-24,Netherlands,Papua New Guinea,ICC Academy,56,5,4,2,31,5,12,5.6,1,early,126
+1199526,2019-10-24,Nigeria,United Arab Emirates,Tolerance Oval,31,3,3,0,44,5,9,3.1,0,early,111
+1199528,2019-10-24,Scotland,Bermuda,Dubai International Cricket Stadium,76,2,5,4,28,4,25,7.6,0,early,204
+1199527,2019-10-24,Hong Kong,Canada,Tolerance Oval,59,3,5,0,26,4,20,5.9,1,early,150
+1201668,2019-10-25,Portugal,Spain,La Manga Club Bottom Ground,43,4,2,2,39,4,23,4.3,0,early,87
+1199531,2019-10-25,Namibia,Kenya,Dubai International Cricket Stadium,75,1,12,0,27,5,17,7.5,1,early,181
+1199532,2019-10-25,Canada,Oman,Sheikh Zayed Stadium,76,2,9,0,26,4,17,7.6,1,early,144
+1201670,2019-10-26,Gibraltar,Spain,La Manga Club Bottom Ground,47,1,1,1,28,3,18,4.7,0,early,98
+1201671,2019-10-26,Spain,Portugal,La Manga Club Bottom Ground,70,1,2,2,23,14,27,7.0,0,early,143
+1199534,2019-10-26,Netherlands,Bermuda,Dubai International Cricket Stadium,87,0,10,0,16,7,30,8.7,1,early,206
+1201669,2019-10-26,Gibraltar,Portugal,La Manga Club Bottom Ground,61,2,2,1,23,4,15,6.1,1,early,113
+1199535,2019-10-26,Namibia,Singapore,Dubai International Cricket Stadium,81,3,7,2,17,5,25,8.1,0,early,191
+1183524,2019-10-27,Australia,Sri Lanka,Adelaide Oval,112,0,11,6,19,2,47,11.2,0,early,233
+1199537,2019-10-27,Nigeria,Hong Kong,Tolerance Oval,43,4,4,1,37,2,6,4.3,1,early,81
+1199539,2019-10-27,Scotland,Netherlands,Dubai International Cricket Stadium,65,3,8,1,29,3,10,6.5,0,early,130
+1199540,2019-10-27,United Arab Emirates,Canada,Sheikh Zayed Stadium,58,3,5,0,27,4,10,5.8,0,early,154
+1199536,2019-10-27,Papua New Guinea,Kenya,Dubai International Cricket Stadium,44,6,3,0,35,5,17,4.4,0,early,118
+1199541,2019-10-29,United Arab Emirates,Netherlands,Dubai International Cricket Stadium,31,5,2,0,37,3,14,3.1,1,early,80
+1183525,2019-10-30,Sri Lanka,Australia,"Brisbane Cricket Ground, Woolloongabba",65,4,6,1,23,3,24,6.5,1,early,117
+1199543,2019-10-30,Scotland,United Arab Emirates,Dubai International Cricket Stadium,81,0,6,4,23,0,30,8.1,1,early,198
+1199545,2019-10-31,Oman,Scotland,ICC Academy,80,2,10,1,21,6,21,8.0,1,early,167
+1199546,2019-11-01,Netherlands,Ireland,Dubai International Cricket Stadium,61,2,5,0,24,5,23,6.1,0,early,158
+1187665,2019-11-01,New Zealand,England,Hagley Oval,72,2,3,4,21,3,24,7.2,0,early,153
+1183526,2019-11-01,Sri Lanka,Australia,Melbourne Cricket Ground,65,2,2,2,20,6,18,6.5,0,early,142
+1199548,2019-11-02,Ireland,Namibia,Dubai International Cricket Stadium,77,3,8,1,20,0,25,7.7,1,early,135
+1199549,2019-11-02,Papua New Guinea,Netherlands,Dubai International Cricket Stadium,52,3,5,1,38,6,17,5.2,1,early,128
+1187666,2019-11-03,New Zealand,England,Westpac Stadium,96,3,5,7,20,4,37,9.6,0,early,176
+1187013,2019-11-03,India,Bangladesh,Arun Jaitley Stadium,69,2,7,2,23,0,25,6.9,0,early,148
+1183528,2019-11-05,Pakistan,Australia,Manuka Oval,62,3,7,0,25,1,24,6.2,1,early,150
+1187014,2019-11-07,Bangladesh,India,Saurashtra Cricket Association Stadium,78,1,10,0,20,1,19,7.8,0,early,153
+1187668,2019-11-08,England,New Zealand,McLean Park,88,2,9,3,21,2,31,8.8,0,middle,241
+1183529,2019-11-08,Pakistan,Australia,Perth Stadium,59,4,7,0,29,3,18,5.9,0,middle,106
+1208606,2019-12-05,Nepal,Bhutan,Tribhuvan University International Cricket Ground,132,1,11,6,17,16,43,13.2,0,middle,236
+1208609,2019-12-06,Nepal,Maldives,Tribhuvan University International Cricket Ground,72,4,5,3,26,1,18,7.2,1,middle,163
+1208612,2019-12-07,Bhutan,Maldives,Tribhuvan University International Cricket Ground,55,3,2,1,27,9,11,5.5,0,middle,117
+1187019,2019-12-08,India,West Indies,Greenfield International Stadium,93,2,5,4,20,12,48,9.3,0,middle,170
+1187020,2019-12-11,India,West Indies,Wankhede Stadium,116,0,12,6,17,2,35,11.6,0,middle,240
+1202243,2020-01-07,Sri Lanka,India,Holkar Cricket Stadium,67,2,8,1,27,5,14,6.7,0,middle,142
+1202244,2020-01-10,India,Sri Lanka,Maharashtra Cricket Association Stadium,92,0,10,2,13,5,20,9.2,0,middle,201
+1203676,2020-01-15,Ireland,West Indies,"National Cricket Stadium, Grenada",130,0,8,9,15,11,24,13.0,1,middle,208
+1187677,2020-01-24,New Zealand,India,Eden Park,91,1,8,4,23,6,18,9.1,0,middle,203
+1213058,2020-01-24,Bangladesh,Pakistan,Gaddafi Stadium,62,0,7,1,28,2,21,6.2,1,middle,141
+1213059,2020-01-25,Bangladesh,Pakistan,Gaddafi Stadium,57,3,5,2,31,1,18,5.7,1,middle,136
+1187678,2020-01-26,New Zealand,India,Eden Park,73,2,6,3,25,2,15,7.3,1,middle,132
+1187679,2020-01-29,India,New Zealand,Seddon Park,92,1,8,4,16,1,15,9.2,0,middle,179
+1187680,2020-01-31,India,New Zealand,Westpac Stadium,83,4,7,3,23,5,28,8.3,0,middle,165
+1187681,2020-02-02,India,New Zealand,Bay Oval,84,1,6,3,20,5,29,8.4,1,middle,163
+1185313,2020-02-12,South Africa,England,Buffalo Park,105,1,10,3,14,7,28,10.5,0,middle,177
+1185314,2020-02-14,England,South Africa,Kingsmead,90,3,7,5,20,1,21,9.0,0,middle,204
+1215138,2020-02-23,Malaysia,Hong Kong,Kinrara Academy Oval,61,3,5,1,24,1,21,6.1,1,middle,152
+1215139,2020-02-24,Malaysia,Hong Kong,Kinrara Academy Oval,77,2,10,1,22,3,20,7.7,1,middle,167
+1215160,2020-02-25,United Arab Emirates,Saudi Arabia,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 2),72,3,6,2,26,2,12,7.2,1,middle,150
+1215159,2020-02-25,Maldives,Oman,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),71,2,4,4,30,6,28,7.1,0,middle,129
+1215161,2020-02-25,Qatar,Bahrain,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),41,3,2,1,40,8,16,4.1,1,middle,106
+1215162,2020-02-25,Iran,Kuwait,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 2),56,4,7,0,39,11,12,5.6,0,middle,108
+1215140,2020-02-26,Hong Kong,Malaysia,Kinrara Academy Oval,73,3,3,4,19,1,17,7.3,1,middle,171
+1215163,2020-02-26,Kuwait,Bahrain,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),105,0,15,3,22,6,35,10.5,0,middle,210
+1185318,2020-02-26,Australia,South Africa,Newlands,114,0,11,3,7,8,30,11.4,0,middle,193
+1217740,2020-03-01,Hong Kong,Nepal,Terdthai Cricket Ground,84,2,10,3,26,1,33,8.4,0,middle,154
+1217741,2020-03-01,Thailand,Malaysia,Terdthai Cricket Ground,27,4,1,0,39,3,12,2.7,1,middle,85
+1217742,2020-03-03,Singapore,Malaysia,Terdthai Cricket Ground,91,0,9,2,17,5,25,9.1,1,middle,239
+1217743,2020-03-03,Thailand,Hong Kong,Terdthai Cricket Ground,41,3,3,0,38,11,10,4.1,1,middle,77
+1217744,2020-03-04,Thailand,Nepal,Terdthai Cricket Ground,25,4,2,0,47,8,10,2.5,1,middle,66
+1217747,2020-03-06,Malaysia,Hong Kong,Terdthai Cricket Ground,60,3,5,1,25,2,15,6.0,1,middle,132
+1207082,2020-03-08,Germany,Spain,Desert Springs Cricket Ground,70,0,3,2,23,3,24,7.0,0,middle,180
+1207081,2020-03-08,Germany,Spain,Desert Springs Cricket Ground,61,3,3,0,24,8,20,6.1,0,middle,139
+1214670,2020-03-09,Bangladesh,Zimbabwe,"Shere Bangla National Stadium, Mirpur",91,0,7,5,19,3,21,9.1,0,middle,200
+1214671,2020-03-11,Zimbabwe,Bangladesh,"Shere Bangla National Stadium, Mirpur",62,1,6,1,25,0,19,6.2,0,middle,119
+1229824,2020-08-21,Isle of Man,Guernsey,College Field,56,2,7,0,28,3,13,5.6,1,middle,100
+1229820,2020-08-29,Belgium,Luxembourg,Pierre Werner Cricket Ground,56,4,3,2,27,3,15,5.6,1,middle,165
+1229823,2020-08-30,Belgium,Luxembourg,Pierre Werner Cricket Ground,56,3,7,0,33,2,24,5.6,1,middle,184
+1198246,2020-09-01,Pakistan,England,Old Trafford,84,2,9,2,18,2,30,8.4,0,middle,190
+1198235,2020-09-04,England,Australia,The Rose Bowl,75,3,9,2,26,1,13,7.5,0,middle,162
+1198236,2020-09-06,Australia,England,The Rose Bowl,60,3,5,3,33,0,19,6.0,1,middle,157
+1198237,2020-09-08,England,Australia,The Rose Bowl,69,2,6,1,26,3,29,6.9,0,middle,145
+1235829,2020-10-16,Bulgaria,Romania,Moara Vlasiei Cricket Ground,62,3,6,0,29,8,21,6.2,1,middle,128
+1235832,2020-10-18,Bulgaria,Romania,Moara Vlasiei Cricket Ground,39,7,3,0,39,5,15,3.9,1,middle,60
+1233465,2020-11-08,Zimbabwe,Pakistan,Rawalpindi Cricket Stadium,66,5,9,1,29,3,13,6.6,0,middle,134
+1237122,2020-11-27,South Africa,England,Newlands,86,2,7,3,18,3,23,8.6,0,middle,179
+1233955,2020-11-29,New Zealand,West Indies,Bay Oval,84,2,10,3,24,2,27,8.4,0,middle,238
+1237123,2020-11-29,South Africa,England,Boland Park,75,3,8,1,23,1,21,7.5,0,middle,146
+1223952,2020-12-04,India,Australia,Manuka Oval,75,2,6,2,20,2,24,7.5,0,middle,161
+1223953,2020-12-06,Australia,India,Sydney Cricket Ground,91,2,11,2,20,5,23,9.1,0,middle,194
+1233959,2020-12-18,Pakistan,New Zealand,Eden Park,48,5,6,0,34,1,16,4.8,1,middle,153
+1233960,2020-12-20,Pakistan,New Zealand,Seddon Park,65,4,10,1,32,0,19,6.5,1,middle,163
+1233961,2020-12-22,New Zealand,Pakistan,McLean Park,76,3,5,4,26,0,19,7.6,0,middle,173
+1243019,2021-02-11,Pakistan,South Africa,Gaddafi Stadium,71,3,4,4,25,3,14,7.1,0,middle,169
+1243020,2021-02-13,Pakistan,South Africa,Gaddafi Stadium,68,3,10,0,26,3,17,6.8,0,middle,144
+1243021,2021-02-14,South Africa,Pakistan,Gaddafi Stadium,61,6,8,2,35,1,14,6.1,0,middle,164
+1233971,2021-02-22,New Zealand,Australia,Hagley Oval,67,3,6,2,28,4,29,6.7,0,middle,184
+1233972,2021-02-25,New Zealand,Australia,University Oval,85,1,6,5,21,0,26,8.5,0,middle,219
+1233973,2021-03-03,Australia,New Zealand,Westpac Stadium,89,2,9,2,22,2,27,8.9,0,middle,208
+1252066,2021-03-03,Sri Lanka,West Indies,"Coolidge Cricket Ground, Antigua",71,2,6,2,23,3,24,7.1,0,middle,131
+1252067,2021-03-05,Sri Lanka,West Indies,"Coolidge Cricket Ground, Antigua",94,0,8,3,13,2,32,9.4,1,middle,160
+1233975,2021-03-07,Australia,New Zealand,Sky Stadium,74,2,8,2,25,4,21,7.4,1,middle,142
+1243388,2021-03-12,India,England,Narendra Modi Stadium,48,4,5,1,33,0,19,4.8,0,middle,124
+1243390,2021-03-16,India,England,Narendra Modi Stadium,55,3,7,0,30,2,25,5.5,0,middle,156
+1243391,2021-03-18,India,England,Narendra Modi Stadium,75,3,7,3,27,8,16,7.5,0,middle,185
+1257404,2021-04-03,Uganda,Namibia,Wanderers,59,2,5,1,27,6,18,5.9,1,middle,134
+1257406,2021-04-05,Namibia,Uganda,"Wanderers Cricket Ground, Windhoek",87,1,12,0,18,3,21,8.7,1,middle,189
+1251575,2021-04-10,South Africa,Pakistan,"The Wanderers Stadium, Johannesburg",98,2,11,5,21,0,43,9.8,1,middle,188
+1251576,2021-04-12,Pakistan,South Africa,"The Wanderers Stadium, Johannesburg",65,2,8,1,26,1,19,6.5,1,middle,140
+1251578,2021-04-16,South Africa,Pakistan,"SuperSport Park, Centurion",85,2,9,3,22,1,21,8.5,0,middle,144
+1257945,2021-04-17,Netherlands,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",50,2,7,0,36,0,13,5.0,0,middle,136
+1257947,2021-04-19,Malaysia,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",68,4,8,2,30,3,23,6.8,0,middle,109
+1257948,2021-04-20,Nepal,Netherlands,"Tribhuvan University International Cricket Ground, Kirtipur",85,2,10,1,22,8,22,8.5,1,middle,206
+1257183,2021-04-21,Pakistan,Zimbabwe,Harare Sports Club,67,3,8,0,24,7,22,6.7,0,middle,149
+1257950,2021-04-22,Nepal,Malaysia,"Tribhuvan University International Cricket Ground, Kirtipur",97,1,4,8,20,6,28,9.7,0,middle,217
+1257184,2021-04-23,Zimbabwe,Pakistan,Harare Sports Club,47,1,4,0,31,2,20,4.7,0,middle,118
+1257185,2021-04-25,Pakistan,Zimbabwe,Harare Sports Club,66,1,7,0,21,0,17,6.6,1,middle,165
+1263711,2021-05-22,Czech Republic,Luxembourg,"Scott Page Field, Vinor",79,3,10,1,27,6,24,7.9,0,middle,161
+1263710,2021-05-22,Austria,Czech Republic,"Scott Page Field, Vinor",60,2,4,0,25,6,14,6.0,0,middle,162
+1263712,2021-05-23,Austria,Luxembourg,"Scott Page Field, Vinor",78,2,6,3,26,1,29,7.8,1,middle,179
+1249206,2021-06-23,Sri Lanka,England,"Sophia Gardens, Cardiff",57,4,4,0,25,5,12,5.7,1,middle,129
+1267307,2021-06-25,Bulgaria,Romania,"National Sports Academy, Sofia",89,4,8,3,24,8,19,8.9,1,middle,157
+1267306,2021-06-25,Serbia,Greece,"National Sports Academy, Sofia",79,3,9,2,33,16,23,7.9,0,middle,144
+1267311,2021-06-26,Bulgaria,Greece,"National Sports Academy, Sofia",78,5,9,2,36,19,31,7.8,0,middle,140
+1249208,2021-06-26,England,Sri Lanka,"The Rose Bowl, Southampton",93,0,8,3,21,9,38,9.3,0,middle,180
+1263152,2021-06-27,South Africa,West Indies,"National Cricket Stadium, St George's, Grenada",95,1,9,3,17,11,18,9.5,0,middle,166
+1263153,2021-06-29,South Africa,West Indies,"National Cricket Stadium, St George's, Grenada",91,3,8,3,20,5,34,9.1,0,middle,167
+1263154,2021-07-01,West Indies,South Africa,"National Cricket Stadium, St George's, Grenada",67,3,5,5,33,0,9,6.7,0,middle,167
+1263155,2021-07-03,South Africa,West Indies,"National Cricket Stadium, St George's, Grenada",87,1,4,4,19,4,27,8.7,1,middle,168
+1268188,2021-07-08,Belgium,Malta,Marsa Sports Club,50,2,2,0,30,12,20,5.0,1,middle,99
+1263157,2021-07-10,West Indies,Australia,"Daren Sammy National Cricket Stadium, Gros Islet, St Lucia",73,3,3,4,26,5,20,7.3,0,middle,196
+1268191,2021-07-10,Belgium,Malta,Marsa Sports Club,56,6,3,1,34,15,19,5.6,1,middle,128
+1263158,2021-07-12,Australia,West Indies,"Daren Sammy National Cricket Stadium, Gros Islet, St Lucia",72,2,8,0,19,4,20,7.2,1,middle,141
+1263159,2021-07-14,Australia,West Indies,"Daren Sammy National Cricket Stadium, Gros Islet, St Lucia",112,1,9,7,22,9,34,11.2,1,middle,189
+1239540,2021-07-16,Pakistan,England,"Trent Bridge, Nottingham",80,0,11,0,17,3,22,8.0,0,middle,232
+1239541,2021-07-18,England,Pakistan,"Headingley, Leeds",105,3,14,4,21,3,24,10.5,0,middle,200
+1251953,2021-07-19,South Africa,Ireland,"The Village, Malahide, Dublin",75,3,6,3,21,2,23,7.5,0,middle,165
+1251954,2021-07-22,South Africa,Ireland,"Civil Service Cricket Club, Stormont, Belfast",58,5,7,0,28,2,17,5.8,1,middle,159
+1267680,2021-07-22,Zimbabwe,Bangladesh,Harare Sports Club,91,2,7,4,18,3,35,9.1,1,middle,152
+1251955,2021-07-24,South Africa,Ireland,"Civil Service Cricket Club, Stormont, Belfast",63,0,4,1,19,1,18,6.3,1,middle,189
+1262758,2021-07-25,India,Sri Lanka,"R Premadasa Stadium, Colombo",78,2,8,1,19,2,23,7.8,0,middle,164
+1262759,2021-07-28,India,Sri Lanka,"R Premadasa Stadium, Colombo",61,1,5,0,23,2,12,6.1,0,middle,132
+1262760,2021-07-29,India,Sri Lanka,"R Premadasa Stadium, Colombo",39,5,3,0,32,1,6,3.9,1,middle,81
+1263165,2021-07-31,Pakistan,West Indies,"Providence Stadium, Guyana",85,1,6,4,20,5,19,8.5,0,middle,157
+1270834,2021-08-03,Bangladesh,Australia,"Shere Bangla National Stadium, Mirpur",58,2,4,2,30,2,21,5.8,0,middle,131
+1271446,2021-08-05,Norway,France,Bayer Uerdingen Cricket Ground,51,5,5,0,37,10,6,5.1,0,middle,112
+1271445,2021-08-05,Norway,Germany,Bayer Uerdingen Cricket Ground,23,7,0,1,48,3,11,2.3,0,middle,76
+1270836,2021-08-06,Bangladesh,Australia,"Shere Bangla National Stadium, Mirpur",60,3,5,1,26,4,28,6.0,1,middle,127
+1270837,2021-08-07,Bangladesh,Australia,"Shere Bangla National Stadium, Mirpur",48,2,3,1,35,4,11,4.8,1,middle,104
+1271448,2021-08-07,Germany,France,Bayer Uerdingen Cricket Ground,59,1,5,0,30,9,18,5.9,0,middle,164
+1271449,2021-08-07,Norway,France,Bayer Uerdingen Cricket Ground,49,2,5,0,34,4,16,4.9,0,middle,131
+1271450,2021-08-08,Norway,Germany,Bayer Uerdingen Cricket Ground,60,2,5,2,32,10,14,6.0,0,middle,185
+1270838,2021-08-09,Bangladesh,Australia,"Shere Bangla National Stadium, Mirpur",60,3,3,1,29,12,11,6.0,1,middle,122
+1273133,2021-08-14,Denmark,Sweden,"Svanholm Park, Brondby",49,1,2,0,32,6,17,4.9,0,middle,135
+1273134,2021-08-15,Sweden,Denmark,"Svanholm Park, Brondby",73,4,8,2,33,7,18,7.3,0,middle,122
+1273141,2021-08-18,Ghana,Rwanda,Gahanga International Cricket Stadium. Rwanda,86,1,13,0,28,8,18,8.6,1,middle,164
+1273143,2021-08-20,Rwanda,Ghana,Gahanga International Cricket Stadium. Rwanda,55,4,5,1,36,10,16,5.5,0,middle,136
+1273136,2021-08-20,Gibraltar,Malta,Gucherre Cricket Ground,71,1,9,0,26,3,31,7.1,0,middle,148
+1273145,2021-08-21,Rwanda,Ghana,Gahanga International Cricket Stadium. Rwanda,79,2,6,3,21,3,25,7.9,1,middle,147
+1273138,2021-08-21,Malta,Gibraltar,Gucherre Cricket Ground,65,3,7,0,30,12,19,6.5,0,middle,197
+1273139,2021-08-22,Portugal,Gibraltar,Gucherre Cricket Ground,114,1,15,0,14,15,34,11.4,0,middle,218
+1272373,2021-08-27,Zimbabwe,Ireland,"Castle Avenue, Dublin",65,3,6,1,25,1,22,6.5,0,middle,117
+1272374,2021-08-29,Zimbabwe,Ireland,"Castle Avenue, Dublin",64,4,6,0,21,6,21,6.4,1,middle,152
+1272093,2021-09-01,New Zealand,Bangladesh,"Shere Bangla National Stadium, Mirpur",40,4,3,0,31,2,17,4.0,1,middle,60
+1272375,2021-09-01,Ireland,Zimbabwe,"Bready Cricket Club, Magheramason, Bready",60,1,5,3,30,0,18,6.0,0,middle,178
+1272376,2021-09-02,Ireland,Zimbabwe,"Bready Cricket Club, Magheramason, Bready",89,0,10,1,17,11,22,8.9,0,middle,174
+1275269,2021-09-02,Luxembourg,Bulgaria,"Moara Vlasiei Cricket Ground, Ilfov County",84,1,8,0,22,12,33,8.4,0,middle,187
+1275270,2021-09-02,Hungary,Czech Republic,"Moara Vlasiei Cricket Ground, Ilfov County",82,1,10,2,32,12,17,8.2,0,middle,165
+1275271,2021-09-03,Bulgaria,Malta,"Moara Vlasiei Cricket Ground, Ilfov County",58,6,3,2,41,13,24,5.8,1,middle,112
+1275272,2021-09-03,Romania,Hungary,"Moara Vlasiei Cricket Ground, Ilfov County",87,3,11,2,30,12,26,8.7,1,middle,195
+1275268,2021-09-03,Romania,Czech Republic,"Moara Vlasiei Cricket Ground, Ilfov County",105,3,14,2,21,13,23,10.5,1,late,211
+1272094,2021-09-03,Bangladesh,New Zealand,"Shere Bangla National Stadium, Mirpur",60,2,4,1,24,1,18,6.0,1,late,141
+1275275,2021-09-04,Romania,Malta,"Moara Vlasiei Cricket Ground, Ilfov County",98,2,12,2,21,6,22,9.8,0,late,202
+1272377,2021-09-04,Zimbabwe,Ireland,"Bready Cricket Club, Magheramason, Bready",51,3,4,2,35,3,17,5.1,1,late,124
+1275276,2021-09-05,Malta,Hungary,"Moara Vlasiei Cricket Ground, Ilfov County",74,1,5,1,27,13,28,7.4,0,late,170
+1275277,2021-09-05,Romania,Luxembourg,"Moara Vlasiei Cricket Ground, Ilfov County",80,4,8,5,31,1,25,8.0,1,late,156
+1272095,2021-09-05,New Zealand,Bangladesh,"Shere Bangla National Stadium, Mirpur",60,4,8,0,29,0,14,6.0,1,late,128
+1271630,2021-09-10,South Africa,Sri Lanka,"R Premadasa Stadium, Colombo",73,1,6,2,19,0,19,7.3,1,late,163
+1275052,2021-09-10,Spain,Germany,"Desert Springs Cricket Ground, Almeria",36,5,3,0,40,5,8,3.6,0,late,128
+1275044,2021-09-10,Kenya,Uganda,Entebbe Cricket Oval,76,1,7,0,26,13,25,7.6,1,late,151
+1272097,2021-09-10,New Zealand,Bangladesh,"Shere Bangla National Stadium, Mirpur",81,3,9,4,27,0,18,8.1,1,late,161
+1275040,2021-09-11,Uganda,Nigeria,Entebbe Cricket Oval,58,2,4,0,28,6,15,5.8,1,late,152
+1275053,2021-09-11,Germany,Spain,"Desert Springs Cricket Ground, Almeria",62,3,6,1,36,8,30,6.2,1,late,115
+1275054,2021-09-11,Germany,Spain,"Desert Springs Cricket Ground, Almeria",62,7,6,1,29,3,16,6.2,0,late,119
+1271631,2021-09-12,Sri Lanka,South Africa,"R Premadasa Stadium, Colombo",75,4,5,3,22,6,17,7.5,1,late,103
+1275042,2021-09-13,Kenya,Nigeria,Entebbe Cricket Oval,71,2,8,0,24,5,21,7.1,1,late,162
+1271632,2021-09-14,Sri Lanka,South Africa,"R Premadasa Stadium, Colombo",62,4,6,0,25,3,10,6.2,1,late,120
+1275047,2021-09-15,Uganda,Nigeria,Entebbe Cricket Oval,53,2,3,0,30,10,18,5.3,1,late,172
+1273271,2021-09-15,Scotland,Zimbabwe,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",59,4,6,1,27,4,19,5.9,1,late,141
+1275051,2021-09-17,Uganda,Kenya,Entebbe Cricket Oval,59,1,3,2,28,5,14,5.9,1,late,120
+1273272,2021-09-17,Zimbabwe,Scotland,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",59,3,5,1,27,5,17,5.9,1,late,136
+1273273,2021-09-19,Scotland,Zimbabwe,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",81,3,11,3,30,4,23,8.1,1,late,177
+1279380,2021-10-05,Estonia,Cyprus,Happy Valley Ground,55,1,5,0,27,4,14,5.5,1,late,130
+1279383,2021-10-07,Cyprus,Isle of Man,Happy Valley Ground,73,2,4,5,28,4,21,7.3,0,late,149
+1280060,2021-10-07,United Arab Emirates,Ireland,"ICC Academy, Dubai",50,4,4,1,32,1,16,5.0,1,late,123
+1279386,2021-10-08,Estonia,Isle of Man,Happy Valley Ground,38,5,1,1,39,4,10,3.8,0,late,71
+1280061,2021-10-08,United Arab Emirates,Ireland,"ICC Academy, Dubai",68,2,9,0,26,1,20,6.8,0,late,163
+1279385,2021-10-08,Cyprus,Estonia,Happy Valley Ground,87,3,4,5,25,8,34,8.7,1,late,160
+1280063,2021-10-08,Papua New Guinea,Scotland,"ICC Academy, Dubai",79,2,10,0,20,6,16,7.9,1,late,154
+1280058,2021-10-09,Scotland,Namibia,"ICC Academy, Dubai",47,3,4,0,30,4,14,4.7,0,late,137
+1280059,2021-10-10,Namibia,Papua New Guinea,"ICC Academy, Dubai",70,4,7,1,24,4,17,7.0,0,late,174
+1282738,2021-10-15,Jersey,Germany,"Desert Springs Cricket Ground, Almeria",67,1,7,2,27,2,23,6.7,0,late,137
+1282740,2021-10-16,Denmark,Germany,"Desert Springs Cricket Ground, Almeria",48,3,3,1,34,5,17,4.8,1,late,110
+1282741,2021-10-16,Jersey,Italy,"Desert Springs Cricket Ground, Almeria",62,2,5,1,23,5,22,6.2,1,late,139
+1283023,2021-10-16,Seychelles,Ghana,Gahanga International Cricket Stadium. Rwanda,47,7,6,1,41,2,12,4.7,1,late,95
+1283024,2021-10-16,Malawi,Uganda,Integrated Polytechnic Regional Centre,40,0,4,0,38,2,23,4.0,1,late,98
+1273713,2021-10-17,Scotland,Bangladesh,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),51,3,3,2,34,5,7,5.1,0,late,140
+1283026,2021-10-17,Swaziland,Malawi,Integrated Polytechnic Regional Centre,68,2,11,0,30,4,16,6.8,0,late,97
+1273712,2021-10-17,Papua New Guinea,Oman,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),70,2,6,2,23,4,24,7.0,0,late,129
+1282742,2021-10-17,Jersey,Denmark,"Desert Springs Cricket Ground, Almeria",29,4,0,0,37,0,11,2.9,0,late,94
+1283025,2021-10-17,Lesotho,Seychelles,Gahanga International Cricket Stadium. Rwanda,61,2,4,1,28,4,19,6.1,0,late,131
+1273717,2021-10-19,Bangladesh,Oman,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),63,2,4,2,26,3,22,6.3,1,late,153
+1283089,2021-10-19,Nigeria,Sierra Leone,University of Lagos Cricket Oval,33,6,2,1,45,4,6,3.3,0,late,99
+1283032,2021-10-19,Swaziland,Uganda,Integrated Polytechnic Regional Centre,35,7,4,0,45,7,14,3.5,1,late,72
+1283029,2021-10-19,Malawi,Ghana,Gahanga International Cricket Stadium. Rwanda,31,4,1,0,35,3,9,3.1,0,late,95
+1282744,2021-10-19,Italy,Denmark,"Desert Springs Cricket Ground, Almeria",81,0,7,3,26,8,25,8.1,0,late,141
+1283030,2021-10-19,Lesotho,Uganda,Integrated Polytechnic Regional Centre,18,7,1,0,48,1,4,1.8,1,late,26
+1273716,2021-10-19,Scotland,Papua New Guinea,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),67,2,7,1,22,4,21,6.7,1,late,165
+1283034,2021-10-20,Swaziland,Ghana,Integrated Polytechnic Regional Centre,37,4,5,0,42,3,11,3.7,0,late,74
+1283033,2021-10-20,Malawi,Seychelles,Gahanga International Cricket Stadium. Rwanda,61,2,4,0,24,6,20,6.1,1,late,142
+1273718,2021-10-20,Netherlands,Namibia,"Zayed Cricket Stadium, Abu Dhabi",69,2,5,1,21,3,15,6.9,0,late,164
+1273719,2021-10-20,Sri Lanka,Ireland,"Zayed Cricket Stadium, Abu Dhabi",78,3,10,1,21,3,24,7.8,0,late,171
+1282747,2021-10-20,Germany,Denmark,"Desert Springs Cricket Ground, Almeria",51,1,4,0,26,3,22,5.1,0,late,119
+1282272,2021-10-21,Malta,Gibraltar,Marsa Sports Club,81,1,5,4,29,8,36,8.1,1,late,213
+1273721,2021-10-21,Oman,Scotland,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),53,3,3,2,29,2,13,5.3,1,late,122
+1282748,2021-10-21,Italy,Germany,"Desert Springs Cricket Ground, Almeria",70,4,7,2,26,2,16,7.0,0,late,117
+1283037,2021-10-21,Uganda,Ghana,Gahanga International Cricket Stadium. Rwanda,80,1,6,3,26,8,29,8.0,0,late,176
+1283091,2021-10-21,Nigeria,Sierra Leone,University of Lagos Cricket Oval,46,5,2,1,36,6,13,4.6,0,late,124
+1273720,2021-10-21,Bangladesh,Papua New Guinea,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),71,2,1,3,16,3,21,7.1,1,late,181
+1282273,2021-10-22,Gibraltar,Switzerland,Marsa Sports Club,59,3,3,1,28,6,20,5.9,1,late,133
+1283038,2021-10-22,Swaziland,Rwanda,Gahanga International Cricket Stadium. Rwanda,54,5,5,1,37,7,4,5.4,1,late,77
+1282275,2021-10-22,Bulgaria,Switzerland,Marsa Sports Club,38,4,4,0,40,4,12,3.8,1,late,81
+1273723,2021-10-22,Netherlands,Sri Lanka,Sharjah Cricket Stadium,,,,,,,,,0,late,44
+1283041,2021-10-22,Uganda,Seychelles,Integrated Polytechnic Regional Centre,65,2,6,0,19,2,18,6.5,1,late,164
+1273722,2021-10-22,Ireland,Namibia,Sharjah Cricket Stadium,71,2,7,1,20,3,10,7.1,1,late,125
+1283092,2021-10-23,Sierra Leone,Nigeria,University of Lagos Cricket Oval,19,2,0,0,49,7,8,1.9,1,late,84
+1282276,2021-10-23,Switzerland,Malta,Marsa Sports Club,83,4,6,4,26,10,29,8.3,1,late,150
+1284489,2021-10-23,Maldives,Saudi Arabia,"West End Park International Cricket Stadium, Doha",39,4,1,2,40,7,15,3.9,1,late,98
+1284491,2021-10-24,Qatar,Maldives,"West End Park International Cricket Stadium, Doha",81,2,5,4,20,6,26,8.1,0,late,154
+1284490,2021-10-24,Bahrain,Kuwait,"West End Park International Cricket Stadium, Doha",67,5,7,3,31,2,15,6.7,0,late,124
+1283093,2021-10-24,Nigeria,Sierra Leone,University of Lagos Cricket Oval,43,2,2,0,34,3,22,4.3,1,late,90
+1273727,2021-10-24,India,Pakistan,Dubai International Cricket Stadium,60,3,4,2,25,1,21,6.0,0,late,151
+1273726,2021-10-24,Bangladesh,Sri Lanka,Sharjah Cricket Stadium,72,2,7,0,20,2,17,7.2,0,late,171
+1282279,2021-10-24,Malta,Switzerland,Marsa Sports Club,68,2,3,1,26,13,27,6.8,1,late,176
+1282278,2021-10-24,Gibraltar,Bulgaria,Marsa Sports Club,115,0,8,4,10,8,34,11.5,1,late,177
+1273730,2021-10-26,New Zealand,Pakistan,Sharjah Cricket Stadium,60,3,5,2,30,2,15,6.0,0,late,134
+1273729,2021-10-26,West Indies,South Africa,Dubai International Cricket Stadium,65,0,3,5,31,3,19,6.5,0,late,143
+1273732,2021-10-27,Scotland,Namibia,"Zayed Cricket Stadium, Abu Dhabi",43,4,3,0,32,5,17,4.3,0,late,109
+1273731,2021-10-27,Bangladesh,England,"Zayed Cricket Stadium, Abu Dhabi",60,3,6,0,25,3,30,6.0,1,late,124
+1284493,2021-10-27,Maldives,Bahrain,"West End Park International Cricket Stadium, Doha",41,3,2,0,32,2,18,4.1,0,late,88
+1284496,2021-10-28,Bahrain,Saudi Arabia,"West End Park International Cricket Stadium, Doha",89,1,4,7,26,5,21,8.9,0,late,179
+1284495,2021-10-28,Maldives,Kuwait,"West End Park International Cricket Stadium, Doha",64,4,5,2,30,6,20,6.4,0,late,103
+1284497,2021-10-29,Kuwait,Qatar,"West End Park International Cricket Stadium, Doha",60,5,3,3,30,2,24,6.0,1,late,126
+1273734,2021-10-29,West Indies,Bangladesh,Sharjah Cricket Stadium,48,3,2,0,25,7,15,4.8,0,late,142
+1273737,2021-10-30,Australia,England,Dubai International Cricket Stadium,41,4,2,0,32,2,14,4.1,0,late,125
+1273736,2021-10-30,Sri Lanka,South Africa,Sharjah Cricket Stadium,67,3,5,2,22,6,23,6.7,0,late,142
+1273739,2021-10-31,India,New Zealand,Dubai International Cricket Stadium,48,3,5,1,34,0,11,4.8,0,late,110
+1273742,2021-11-02,Pakistan,Namibia,"Zayed Cricket Stadium, Abu Dhabi",59,0,5,0,24,0,23,5.9,1,late,189
+1283042,2021-11-02,Botswana,Sierra Leone,Gahanga International Cricket Stadium. Rwanda,80,1,8,2,24,7,24,8.0,1,late,157
+1273741,2021-11-02,Bangladesh,South Africa,"Zayed Cricket Stadium, Abu Dhabi",40,5,2,0,34,5,9,4.0,0,late,84
+1283043,2021-11-02,Tanzania,Mozambique,Gahanga International Cricket Stadium. Rwanda,128,2,14,5,18,16,27,12.8,1,late,242
+1273743,2021-11-03,New Zealand,Scotland,Dubai International Cricket Stadium,70,3,6,1,28,11,16,7.0,0,late,172
+1283045,2021-11-03,Sierra Leone,Tanzania,Gahanga International Cricket Stadium. Rwanda,41,4,2,0,39,11,5,4.1,1,late,99
+1283044,2021-11-03,Mozambique,Cameroon,Gahanga International Cricket Stadium. Rwanda,100,0,13,1,26,14,30,10.0,0,late,209
+1273745,2021-11-04,Bangladesh,Australia,Dubai International Cricket Stadium,58,5,7,1,34,4,20,5.8,0,late,73
+1283047,2021-11-05,Mozambique,Sierra Leone,Gahanga International Cricket Stadium. Rwanda,55,4,7,0,35,2,12,5.5,1,late,96
+1273747,2021-11-05,New Zealand,Namibia,Sharjah Cricket Stadium,62,2,5,1,23,1,16,6.2,0,late,163
+1273748,2021-11-05,Scotland,India,Dubai International Cricket Stadium,44,4,5,1,37,1,15,4.4,0,late,85
+1283046,2021-11-05,Cameroon,Botswana,Gahanga International Cricket Stadium. Rwanda,34,3,5,0,46,6,13,3.4,1,late,51
+1273749,2021-11-06,West Indies,Australia,"Zayed Cricket Stadium, Abu Dhabi",74,4,8,2,22,5,21,7.4,0,late,157
+1283049,2021-11-06,Tanzania,Cameroon,Gahanga International Cricket Stadium. Rwanda,101,3,11,2,22,14,24,10.1,1,late,240
+1283048,2021-11-06,Botswana,Mozambique,Gahanga International Cricket Stadium. Rwanda,55,0,5,1,34,2,10,5.5,1,late,152
+1283051,2021-11-07,Tanzania,Botswana,Gahanga International Cricket Stadium. Rwanda,75,4,7,3,27,3,26,7.5,1,late,143
+1273753,2021-11-08,Namibia,India,Dubai International Cricket Stadium,51,4,3,1,31,6,16,5.1,0,late,132
+1286670,2021-11-08,Canada,Belize,"Coolidge Cricket Ground, Antigua",99,1,13,1,18,10,30,9.9,1,late,234
+1286673,2021-11-08,United States of America,Bermuda,"Sir Vivian Richards Stadium, North Sound, Antigua",96,2,12,3,20,1,31,9.6,1,late,172
+1286672,2021-11-08,Belize,Panama,"Coolidge Cricket Ground, Antigua",54,3,3,1,34,11,21,5.4,1,late,143
+1286674,2021-11-10,Canada,United States of America,"Coolidge Cricket Ground, Antigua",58,2,9,0,30,2,22,5.8,1,late,142
+1286677,2021-11-10,Bermuda,Bahamas,"Coolidge Cricket Ground, Antigua",131,0,15,6,19,9,63,13.1,0,late,239
+1286675,2021-11-10,Argentina,Belize,"Sir Vivian Richards Stadium, North Sound, Antigua",78,4,9,1,21,2,30,7.8,1,late,171
+1286681,2021-11-11,Argentina,United States of America,"Sir Vivian Richards Stadium, North Sound, Antigua",48,4,4,0,31,9,16,4.8,1,late,90
+1273755,2021-11-11,Pakistan,Australia,Dubai International Cricket Stadium,71,1,7,1,22,4,20,7.1,0,late,176
+1286682,2021-11-13,Bahamas,United States of America,"Coolidge Cricket Ground, Antigua",31,1,3,0,40,2,13,3.1,1,late,90
+1273756,2021-11-14,New Zealand,Australia,Dubai International Cricket Stadium,57,1,5,1,26,1,20,5.7,0,late,172
+1289042,2021-11-17,Nigeria,Tanzania,Gahanga International Cricket Stadium. Rwanda,50,4,4,1,36,2,13,5.0,1,late,114
+1289043,2021-11-17,Kenya,Uganda,Integrated Polytechnic Regional Centre,47,2,5,0,34,3,24,4.7,1,late,161
+1289045,2021-11-17,Tanzania,Kenya,Integrated Polytechnic Regional Centre,83,3,9,3,26,4,24,8.3,1,late,187
+1278671,2021-11-17,New Zealand,India,"Sawai Mansingh Stadium, Jaipur",65,1,5,1,22,4,17,6.5,0,late,164
+1289049,2021-11-18,Nigeria,Uganda,Integrated Polytechnic Regional Centre,36,3,3,0,34,2,15,3.6,0,late,112
+1289048,2021-11-18,Tanzania,Kenya,Gahanga International Cricket Stadium. Rwanda,64,4,7,2,29,1,9,6.4,1,late,101
+1289046,2021-11-18,Tanzania,Uganda,Gahanga International Cricket Stadium. Rwanda,60,2,6,1,29,1,24,6.0,1,late,140
+1289047,2021-11-18,Nigeria,Kenya,Integrated Polytechnic Regional Centre,62,3,5,2,31,2,25,6.2,1,late,130
+1277974,2021-11-19,Bangladesh,Pakistan,"Shere Bangla National Stadium, Mirpur",40,4,2,0,33,6,7,4.0,1,late,127
+1278672,2021-11-19,New Zealand,India,"JSCA International Stadium Complex, Ranchi",84,2,9,2,19,2,15,8.4,0,late,153
+1289053,2021-11-20,Tanzania,Nigeria,Integrated Polytechnic Regional Centre,54,3,6,1,35,4,13,5.4,1,late,136
+1289051,2021-11-20,Kenya,Nigeria,Integrated Polytechnic Regional Centre,84,4,11,3,29,6,18,8.4,0,late,168
+1278673,2021-11-21,India,New Zealand,"Eden Gardens, Kolkata",90,3,10,3,23,4,19,9.0,1,late,184
+1277976,2021-11-22,Bangladesh,Pakistan,"Shere Bangla National Stadium, Mirpur",52,2,6,1,33,2,15,5.2,1,late,124
+1287773,2021-12-13,Pakistan,West Indies,"National Stadium, Karachi",75,2,9,0,20,0,28,7.5,0,late,200
+1287774,2021-12-14,Pakistan,West Indies,"National Stadium, Karachi",73,2,8,1,25,4,21,7.3,1,late,172
+1287775,2021-12-16,West Indies,Pakistan,"National Stadium, Karachi",99,2,9,6,23,2,30,9.9,1,late,207
+1291187,2021-12-22,United States of America,Ireland,"Central Broward Regional Park Stadium Turf Ground, Lauderhill",51,4,2,0,28,9,22,5.1,1,late,188
+1291188,2021-12-23,Ireland,United States of America,"Central Broward Regional Park Stadium Turf Ground, Lauderhill",84,4,12,2,23,0,18,8.4,0,late,150
