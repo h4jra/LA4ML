@@ -1,10 +1,10 @@
 # Linear Algebra Fall 2026 Project: Cricket Analytics
 
-**Roll numbers:** 25I-0711, 25I-0832
+**Roll numbers: **
 **VARIANT = 7** (Women's T20Is, 2023 to Jan 2025)
 **SEED = 543**
 
-(S = 250711 + 250832 = 501543; VARIANT = S mod 8 = 7; SEED = S mod 1000 = 543.)
+( S = roll no 1 + roll no 2; VARIANT = S mod 8 = 7; SEED = S mod 1000 = 543.)
 
 ## Contents
 - `part_A.ipynb`: Part A (tasks A1 to A6), all outputs visible.
